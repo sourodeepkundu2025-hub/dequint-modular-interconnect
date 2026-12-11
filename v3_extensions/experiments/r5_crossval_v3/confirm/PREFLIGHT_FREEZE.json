@@ -1,0 +1,64 @@
+{
+  "critique_id": "R-NPJ-5",
+  "evidence_classes": [
+    "EC-3",
+    "EC-4"
+  ],
+  "frozen_baseline_sha256": "c75b64605591dd2dea3aeb599b53eb15a22b9125048cd04d6d4df1dccf1cb4d8",
+  "frozen_v2_baseline_sha256": "4118d1db611961c15d28e11016945fafafdb062be08fc0087411ec94df849f9d",
+  "git_heads": {
+    "dequint_q1_foundry": "7651b60364ee15f01cf04fcaea48ced9a2991316",
+    "dequint_research": "17ffa827e854650b711744d41527c444926f053b",
+    "sequence": "88f92cca8aaa6dbf82bccc6a759465120afbdd34"
+  },
+  "package_versions": {
+    "dequint_v2": "2.0.0",
+    "dequint_v3": "3.0.0",
+    "networkx": "3.7",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "pymatching": "2.4.0",
+    "pytest": "9.2.0",
+    "python": "3.12.0",
+    "python-docx": "1.2.0",
+    "qiskit": "2.2.3",
+    "qiskit-aer": "0.17.2",
+    "scipy": "1.18.1",
+    "sequence": "1.3.0",
+    "simpy": "4.1.1",
+    "stim": "1.16.0"
+  },
+  "phase": "confirm",
+  "planned_simpy_runs": 380,
+  "qpu_jobs_submitted": 0,
+  "schema_version": "3.0",
+  "seeds": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020
+  ],
+  "source_sha256s": {
+    "v3_extensions/dequint_v3/__init__.py": "58ba64c930a26f6ede32bebbe6b5b31e616b945c478b20e46d1f7b22e16a04b2",
+    "v3_extensions/dequint_v3/r5_simpy_native_crossval.py": "669da33521e9c9335206a77200a1ac449acaf3f80c1d67a9d96b5874f5f31168",
+    "v3_extensions/scripts/run_r4_r5_rf_crossval.py": "3d96594102bfcdeed9f0ff6a0512b6a5d83ddfbde236680979d8210d00b4937e"
+  },
+  "study_id": "EXP-NPJ-05B",
+  "utc_timestamp": "2026-12-05T17:28:36.896885+00:00"
+}

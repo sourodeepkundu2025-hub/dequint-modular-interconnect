@@ -1,0 +1,24 @@
+{
+  "artifact_sha256s": {
+    "PREFLIGHT_FREEZE.json": "b45f153ed43182a360de4e6f19a1eee5e585d4c884e396d2d424ea0db54b77bc",
+    "R5_SUMMARY.md": "01edac429ce14d5bb46ce36912fcb889c57eee481f8065648bdc676c8cbb768d",
+    "contrasts.json": "67f8dc447e0c504185a936b3e6872a428937e2296afef60e5ad7344c7c92c36d",
+    "r5_tost_and_native_crossval.json": "ce27f8ecf5ae2c30227c6fdf9c4dd3671ef8582caae49de5be95c7cd24f755b4",
+    "raw_runs.jsonl": "3bd2a0643bc7f7b5d9b30faef1c9984f0fbd6af3c0c11591ac7d24e47a434da6",
+    "summary.csv": "47d6435f302879c9183aec9bde23011805430b3aec26a1606d160d7ed9d71d0b"
+  },
+  "critique_id": "R-NPJ-5",
+  "native_ec4_bk_trials": 3000,
+  "native_ec4_mesh_runs": 32,
+  "ok": true,
+  "phase": "confirm",
+  "policy_concordance_rate": 1.0,
+  "qpu_jobs_submitted": 0,
+  "resource_leaks": 0,
+  "schema_version": "3.0",
+  "simpy_ec3_runs": 380,
+  "study_id": "EXP-NPJ-05B",
+  "tost_pass_rate": 0.4868421052631579,
+  "total_runs": 412,
+  "wall_time_s": 75.7874838000007
+}

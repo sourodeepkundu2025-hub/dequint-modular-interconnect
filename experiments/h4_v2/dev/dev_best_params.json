@@ -1,0 +1,55 @@
+{
+  "all_dev_candidates": [
+    {
+      "arm": "hybrid_c4_d2",
+      "delta_ci95_hi": 4.286822124999249e-08,
+      "delta_ci95_lo": 3.312792609374125e-08,
+      "delta_mean_s": 3.7951466666664286e-08,
+      "holm_p_adj": 0.0078125
+    },
+    {
+      "arm": "hybrid_c4_d3",
+      "delta_ci95_hi": 1.4744462447916708e-08,
+      "delta_ci95_lo": 4.423467916667115e-09,
+      "delta_mean_s": 9.755366666665471e-09,
+      "holm_p_adj": 0.013671875
+    },
+    {
+      "arm": "hybrid_c8_d2",
+      "delta_ci95_hi": -5.905787395834406e-09,
+      "delta_ci95_lo": -1.2981967656252202e-08,
+      "delta_mean_s": -9.466581250000544e-09,
+      "holm_p_adj": 0.0078125
+    },
+    {
+      "arm": "hybrid_c8_d3",
+      "delta_ci95_hi": -1.9453503854166732e-08,
+      "delta_ci95_lo": -2.6767734479167594e-08,
+      "delta_mean_s": -2.3053768750000246e-08,
+      "holm_p_adj": 0.0078125
+    }
+  ],
+  "dev_seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010
+  ],
+  "evidence_class": "EC-3",
+  "schema_version": "2.0",
+  "selected_arm": "hybrid_c8_d3",
+  "selected_d_star_8x8": 3,
+  "selected_delta_ci95_s": [
+    -2.6767734479167594e-08,
+    -1.9453503854166732e-08
+  ],
+  "selected_delta_mean_s": -2.3053768750000246e-08,
+  "selected_radio_channels_8x8": 8,
+  "study_id": "H4_WINOC_CROSSOVER_AND_ENVELOPE"
+}

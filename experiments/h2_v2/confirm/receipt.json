@@ -1,0 +1,17 @@
+{
+  "artifact_sha256s": {
+    "H2_SUMMARY.md": "e25eab3aa0000c8dc0de571e4ce4e2e61a553c046c7435424a4dcba8fa1e2311",
+    "PREFLIGHT_FREEZE.json": "6034e5c501423f8bd2ddb8cb6f30dd8919bbfb932709506712c370c54317859b",
+    "contrasts.json": "45683435f8648ec52fcb97f63deb4bd3a7a38e868b30f448ecb9ff57cff0965c",
+    "ec1_switch_loss_bounds.json": "344b60834d70b1848e970dcd79f4f9b310e80b40438b5d33cb2f38da418b39e5",
+    "raw_runs.jsonl": "ce7270dc50ab85add5c81c1d040b70c91431eb13de8d80d64632e4bcce35a09e",
+    "summary.csv": "b80ebf2e5eff1e4b48767b07189d71437fed68e12c0f2935190e37702ea7593d"
+  },
+  "kill_criteria_passed": false,
+  "ok": true,
+  "phase": "confirm",
+  "qpu_jobs_submitted": 0,
+  "resource_leaks": 0,
+  "total_runs": 1536,
+  "wall_time_s": 777.5055838999979
+}

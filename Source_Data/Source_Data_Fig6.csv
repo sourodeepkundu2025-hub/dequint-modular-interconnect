@@ -1,0 +1,99 @@
+panel,series,label,x_value,y_value,ci95_lo,ci95_hi,extra_value,units
+a_left_fdma_crossover,4×4,hybrid_plane_sep_fdma8,2,-0.008215,-0.015491,0.005426,,M_ch_vs_delta_quantum_us
+a_left_fdma_crossover,4×4,hybrid_plane_sep_fdma4,4,-0.002258,-0.009432,0.011345,,M_ch_vs_delta_quantum_us
+a_left_fdma_crossover,4×4,winoc_1ch_all,16,0.687068,0.631195,0.740572,,M_ch_vs_delta_quantum_us
+a_left_fdma_crossover,8×8,hybrid_plane_sep_fdma16,4,-0.035379,-0.037997,-0.033011,,M_ch_vs_delta_quantum_us
+a_left_fdma_crossover,8×8,hybrid_plane_sep_fdma8,8,-0.026272,-0.02856,-0.024254,,M_ch_vs_delta_quantum_us
+a_left_fdma_crossover,8×8,hybrid_plane_sep_fdma4,16,0.006186,0.003517,0.008777,,M_ch_vs_delta_quantum_us
+a_left_fdma_crossover,8×8,winoc_1ch_all,64,5.710045,5.435382,6.022823,,M_ch_vs_delta_quantum_us
+a_left_fdma_crossover,16×16,hybrid_plane_sep_fdma16,16,-0.048334,-0.073143,-0.032072,,M_ch_vs_delta_quantum_us
+a_left_fdma_crossover,16×16,hybrid_plane_sep_fdma8,32,0.016676,-0.005486,0.034248,,M_ch_vs_delta_quantum_us
+a_left_fdma_crossover,16×16,winoc_1ch_all,256,60.356395,58.269052,62.565254,,M_ch_vs_delta_quantum_us
+a_right_rf_tolerance,16x16_guard_1.00,fdma16_p0_g100,0.0,-0.048334,-0.072659,-0.031937,holm_p=0.0058594,rf_per_vs_delta_quantum_us
+a_right_rf_tolerance,16x16_guard_1.00,fdma16_p1e3_g100,0.001,-0.047424,-0.071857,-0.031079,holm_p=0.0058594,rf_per_vs_delta_quantum_us
+a_right_rf_tolerance,16x16_guard_1.00,fdma16_p1e2_g100,0.01,-0.044339,-0.068186,-0.028014,holm_p=0.0058594,rf_per_vs_delta_quantum_us
+a_right_rf_tolerance,16x16_guard_1.00,fdma16_p5e2_g100,0.05,-0.027991,-0.050738,-0.010982,holm_p=0.037109,rf_per_vs_delta_quantum_us
+a_right_rf_tolerance,16x16_guard_0.85,fdma16_p0_g85,0.0,-0.039338,-0.063352,-0.022943,holm_p=0.0058594,rf_per_vs_delta_quantum_us
+a_right_rf_tolerance,16x16_guard_0.85,fdma16_p1e3_g85,0.001,-0.038378,-0.062525,-0.022065,holm_p=0.0058594,rf_per_vs_delta_quantum_us
+a_right_rf_tolerance,16x16_guard_0.85,fdma16_p1e2_g85,0.01,-0.035345,-0.058832,-0.019091,holm_p=0.0058594,rf_per_vs_delta_quantum_us
+a_right_rf_tolerance,16x16_guard_0.85,fdma16_p5e2_g85,0.05,-0.018861,-0.041346,-0.001725,holm_p=0.1543,rf_per_vs_delta_quantum_us
+a_right_rf_tolerance,16x16_guard_0.70,fdma16_p0_g70,0.0,-0.025786,-0.049323,-0.009542,holm_p=0.020508,rf_per_vs_delta_quantum_us
+a_right_rf_tolerance,16x16_guard_0.70,fdma16_p1e3_g70,0.001,-0.02487,-0.048453,-0.008718,holm_p=0.020508,rf_per_vs_delta_quantum_us
+a_right_rf_tolerance,16x16_guard_0.70,fdma16_p1e2_g70,0.01,-0.021798,-0.044866,-0.005846,holm_p=0.04834,rf_per_vs_delta_quantum_us
+a_right_rf_tolerance,16x16_guard_0.70,fdma16_p5e2_g70,0.05,-0.004987,-0.02714,0.012286,holm_p=0.90967,rf_per_vs_delta_quantum_us
+b_left_cryo_rf_link,eta_0.77_6GHz_6dBfade,60GHz_4K_30KLNA,1.0,22.3755,,,2.314e-37,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.77_6GHz_6dBfade,60GHz_4K_30KLNA,2.0,22.2744,,,1.709e-36,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.77_6GHz_6dBfade,60GHz_4K_30KLNA,3.0,22.111,,,3.930e-35,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.77_6GHz_6dBfade,60GHz_4K_30KLNA,4.0,21.8921,,,2.191e-33,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.77_6GHz_6dBfade,60GHz_4K_30KLNA,5.0,21.626,,,2.234e-31,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.77_6GHz_6dBfade,60GHz_4K_30KLNA,6.0,21.3214,,,3.182e-29,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.77_6GHz_6dBfade,60GHz_4K_30KLNA,7.0,20.987,,,5.021e-27,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.77_6GHz_6dBfade,60GHz_4K_30KLNA,8.0,20.6307,,,7.335e-25,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.77_6GHz_6dBfade,60GHz_4K_30KLNA,9.0,20.2593,,,8.742e-23,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.77_6GHz_6dBfade,60GHz_4K_30KLNA,10.0,19.8786,,,7.846e-21,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.50_6GHz_6dBfade,60GHz_4K_30KLNA,1.0,22.329,,,5.840e-37,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.50_6GHz_6dBfade,60GHz_4K_30KLNA,2.0,22.0954,,,5.266e-35,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.50_6GHz_6dBfade,60GHz_4K_30KLNA,3.0,21.7321,,,3.654e-32,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.50_6GHz_6dBfade,60GHz_4K_30KLNA,4.0,21.2697,,,7.141e-29,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.50_6GHz_6dBfade,60GHz_4K_30KLNA,5.0,20.7394,,,1.672e-25,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.50_6GHz_6dBfade,60GHz_4K_30KLNA,6.0,20.1686,,,2.645e-22,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.50_6GHz_6dBfade,60GHz_4K_30KLNA,7.0,19.5783,,,2.089e-19,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.50_6GHz_6dBfade,60GHz_4K_30KLNA,8.0,18.9841,,,7.394e-17,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.50_6GHz_6dBfade,60GHz_4K_30KLNA,9.0,18.3964,,,1.183e-14,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.50_6GHz_6dBfade,60GHz_4K_30KLNA,10.0,17.8217,,,9.144e-13,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.30_6GHz_6dBfade,60GHz_4K_30KLNA,1.0,22.1891,,,8.915e-36,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.30_6GHz_6dBfade,60GHz_4K_30KLNA,2.0,21.5874,,,4.269e-31,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.30_6GHz_6dBfade,60GHz_4K_30KLNA,3.0,20.7394,,,1.672e-25,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.30_6GHz_6dBfade,60GHz_4K_30KLNA,4.0,19.7762,,,2.466e-20,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.30_6GHz_6dBfade,60GHz_4K_30KLNA,5.0,18.7871,,,4.373e-16,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.30_6GHz_6dBfade,60GHz_4K_30KLNA,6.0,17.8217,,,9.144e-13,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.30_6GHz_6dBfade,60GHz_4K_30KLNA,7.0,16.9031,,,3.255e-10,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.30_6GHz_6dBfade,60GHz_4K_30KLNA,8.0,16.0396,,,2.972e-08,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.30_6GHz_6dBfade,60GHz_4K_30KLNA,9.0,15.2321,,,9.810e-07,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.30_6GHz_6dBfade,60GHz_4K_30KLNA,10.0,14.4779,,,1.520e-05,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.15_6GHz_6dBfade,60GHz_4K_30KLNA,1.0,21.5874,,,4.269e-31,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.15_6GHz_6dBfade,60GHz_4K_30KLNA,2.0,19.7762,,,2.466e-20,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.15_6GHz_6dBfade,60GHz_4K_30KLNA,3.0,17.8217,,,9.144e-13,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.15_6GHz_6dBfade,60GHz_4K_30KLNA,4.0,16.0396,,,2.972e-08,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.15_6GHz_6dBfade,60GHz_4K_30KLNA,5.0,14.4779,,,1.520e-05,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.15_6GHz_6dBfade,60GHz_4K_30KLNA,6.0,13.1134,,,7.709e-04,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.15_6GHz_6dBfade,60GHz_4K_30KLNA,7.0,11.9121,,,1.033e-02,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.15_6GHz_6dBfade,60GHz_4K_30KLNA,8.0,10.844,,,6.107e-02,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.15_6GHz_6dBfade,60GHz_4K_30KLNA,9.0,9.8849,,,2.063e-01,distance_cm_vs_sinr_db_and_per
+b_left_cryo_rf_link,eta_0.15_6GHz_6dBfade,60GHz_4K_30KLNA,10.0,9.0162,,,4.558e-01,distance_cm_vs_sinr_db_and_per
+b_right_cryo_thermal,20 mK TO (rej.),20mK,16,37333.386667,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,20 mK TO (rej.),20mK,64,184000.213333,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,20 mK TO (rej.),20mK,256,797334.186667,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,20 mK TO (rej.),20mK,1024,3304003.413333,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,20 mK RF (rej.),20mK,16,1867.093333,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,20 mK RF (rej.),20mK,64,6668.72,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,20 mK RF (rej.),20mK,256,25875.493333,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,20 mK RF (rej.),20mK,1024,102703.12,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,Un-staged 20 mK,20mK,16,0.426667,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,Un-staged 20 mK,20mK,64,2.053333,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,Un-staged 20 mK,20mK,256,8.826667,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,Un-staged 20 mK,20mK,1024,36.453333,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,1 K Phot. (20 mK),20mK,16,0.053333,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,1 K Phot. (20 mK),20mK,64,0.213333,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,1 K Phot. (20 mK),20mK,256,0.853333,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,1 K Phot. (20 mK),20mK,1024,3.413333,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,1 K Phot. (1 K),1K,16,0.030053,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,1 K Phot. (1 K),1K,64,0.12252,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,1 K Phot. (1 K),1K,256,0.494653,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,1 K Phot. (1 K),1K,1024,1.98772,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,1 K Phot. (4 K),4K,16,0.0256,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,1 K Phot. (4 K),4K,64,0.095467,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,1 K Phot. (4 K),4K,256,0.376,,,,cores_vs_load_over_capacity
+b_right_cryo_thermal,1 K Phot. (4 K),4K,1024,1.500267,,,,cores_vs_load_over_capacity
+c_left_simpy_concordance,Slow/Low-F₀ Collapse,completion_rate,-0.42083333,-0.42395833,,,1.0074,sequence_delta_vs_simpy_delta_and_ratio
+c_left_simpy_concordance,Cong. Gated vs Raw,quality_qualified_rate,0.23541667,0.23645833,,,1.0044,sequence_delta_vs_simpy_delta_and_ratio
+c_left_simpy_concordance,Cong. Gated vs Uncond.,quality_qualified_rate,0.08541667,0.06770833,,,0.7927,sequence_delta_vs_simpy_delta_and_ratio
+c_left_simpy_concordance,Cong. EPR Savings,attempts,-1155.8,-1148.25,,,0.9935,sequence_delta_vs_simpy_delta_and_ratio
+c_left_simpy_concordance,0 dB Global vs Per-Link,completion_rate,0.01041667,0.009375,,,0.9,sequence_delta_vs_simpy_delta_and_ratio
+c_left_simpy_concordance,0.5 dB Tiered vs Global,completion_rate,0.4625,0.47708333,,,1.0315,sequence_delta_vs_simpy_delta_and_ratio
+c_left_simpy_concordance,1-Hop 1-Ch vs Wired,mean_classical_msg_latency_s,2e-08,2e-08,,,1.0234,sequence_delta_vs_simpy_delta_and_ratio
+c_left_simpy_concordance,8×8 FDMA vs Wired,mean_classical_msg_latency_s,-5e-08,-5e-08,,,0.9877,sequence_delta_vs_simpy_delta_and_ratio
+c_right_native_photonic,2×2 F₀=0.99,event_vs_native_vs_budget,0.976565,0.972288,,,0.002136,fidelity_and_residual
+c_right_native_photonic,2×2 F₀=0.95,event_vs_native_vs_budget,0.926414,0.922436,,,0.002435,fidelity_and_residual
+c_right_native_photonic,4×4 F₀=0.99,event_vs_native_vs_budget,0.957369,0.949336,,,0.003635,fidelity_and_residual
+c_right_native_photonic,4×4 F₀=0.95,event_vs_native_vs_budget,0.858013,0.851262,,,0.004786,fidelity_and_residual

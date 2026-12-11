@@ -1,0 +1,54 @@
+{
+  "dev_grid_spillover_queue_threshold": [
+    0,
+    1,
+    2
+  ],
+  "evidence_classes": [
+    "EC-1",
+    "EC-3"
+  ],
+  "frozen_baseline_sha256": "c75b64605591dd2dea3aeb599b53eb15a22b9125048cd04d6d4df1dccf1cb4d8",
+  "git_heads": {
+    "dequint_q1_foundry": null,
+    "dequint_research": "17ffa827e854650b711744d41527c444926f053b",
+    "sequence": "88f92cca8aaa6dbf82bccc6a759465120afbdd34"
+  },
+  "package_versions": {
+    "dequint_v2": "2.0.0",
+    "networkx": "3.7",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "pytest": "9.2.0",
+    "python": "3.12.0",
+    "qiskit": "2.2.3",
+    "qiskit-aer": "0.17.2",
+    "scipy": "1.18.1",
+    "sequence": "1.3.0",
+    "simpy": "4.1.1",
+    "stim": "1.16.0"
+  },
+  "phase": "dev",
+  "qpu_jobs_submitted": 0,
+  "schema_version": "2.0",
+  "seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010
+  ],
+  "source_sha256s": {
+    "scripts/run_h2_study.py": "adc7be8eb7b2671d7d1828982e76b95c7c16d8c64ffd449fa559275c5a9d489c",
+    "src/dequint_v2/__init__.py": "a6f1d652662f9e9ca26b14e1518db8effcde70aabeeeca342751bf7c8f288707",
+    "src/dequint_v2/h2_hybrid_bsm.py": "d990e39c2a5cde25acd4a7cbd6447af7c886e06f17642fee27f403edfbb9f662",
+    "src/dequint_v2/stats.py": "d7c3cdda56f2c6885d9ad24a4c9ff267e613b97201887fdeda42979646cd34ad"
+  },
+  "study_id": "EXP-DEQ-02",
+  "utc_timestamp": "2026-12-02T07:51:02.427930+00:00"
+}

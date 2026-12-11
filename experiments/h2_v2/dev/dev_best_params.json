@@ -1,0 +1,47 @@
+{
+  "all_candidates": [
+    {
+      "arm_label": "tiered_hybrid_th0",
+      "mean_completed_latency_s": 0.0014623971814825929,
+      "mean_completion_rate": 0.9854166666666666,
+      "mean_quality_qualified_rate": 0.28750000000000003,
+      "spillover_queue_threshold": 0
+    },
+    {
+      "arm_label": "tiered_hybrid_th1",
+      "mean_completed_latency_s": 0.0016252574960188663,
+      "mean_completion_rate": 0.9895833333333334,
+      "mean_quality_qualified_rate": 0.2423611111111111,
+      "spillover_queue_threshold": 1
+    },
+    {
+      "arm_label": "tiered_hybrid_th2",
+      "mean_completed_latency_s": 0.0019309002037944986,
+      "mean_completion_rate": 0.9833333333333334,
+      "mean_quality_qualified_rate": 0.18819444444444441,
+      "spillover_queue_threshold": 2
+    }
+  ],
+  "schema_version": "2.0",
+  "selected_on_seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010
+  ],
+  "selection_summary": {
+    "arm_label": "tiered_hybrid_th0",
+    "mean_completed_latency_s": 0.0014623971814825929,
+    "mean_completion_rate": 0.9854166666666666,
+    "mean_quality_qualified_rate": 0.28750000000000003,
+    "spillover_queue_threshold": 0
+  },
+  "spillover_queue_threshold": 0,
+  "study_id": "EXP-DEQ-02"
+}

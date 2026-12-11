@@ -1,0 +1,111 @@
+panel,benchmark,policy,x_value,y_value,ci95_lo,ci95_hi,extra_value,units
+a_forced_cut_epr_symmetric,QFT-16 (Q=6/core),Static-HH / SABRE*,qft_16,527.9,526.097,529.7,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QAOA-16 (3-reg),Static-HH / SABRE*,qaoa_16_3reg,88.6,83.6,93.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-24 (24 qubits),Static-HH / SABRE*,qft_24,2808.0,2808.0,2808.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QAOA-24 (3-reg),Static-HH / SABRE*,qaoa_24_3reg,170.0,164.667,175.333,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-16 Tight (Q=4/core),Static-HH / SABRE*,qft_16_tight,1024.0,1024.0,1024.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-16 (Q=6/core),Queue-Rend. (KL),qft_16,115.7,109.3,122.05,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QAOA-16 (3-reg),Queue-Rend. (KL),qaoa_16_3reg,46.0,43.65,48.35,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-24 (24 qubits),Queue-Rend. (KL),qft_24,403.083,385.917,420.083,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QAOA-24 (3-reg),Queue-Rend. (KL),qaoa_24_3reg,57.917,55.917,60.083,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-16 Tight (Q=4/core),Queue-Rend. (KL),qft_16_tight,272.333,265.5,278.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-16 (Q=6/core),Time-Slice* (KL),qft_16,156.0,156.0,156.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QAOA-16 (3-reg),Time-Slice* (KL),qaoa_16_3reg,56.15,53.05,59.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-24 (24 qubits),Time-Slice* (KL),qft_24,812.0,800.0,824.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QAOA-24 (3-reg),Time-Slice* (KL),qaoa_24_3reg,87.333,81.333,93.75,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-16 Tight (Q=4/core),Time-Slice* (KL),qft_16_tight,188.0,188.0,188.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-16 (Q=6/core),Telegate-2D* (KL),qft_16,256.0,256.0,256.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QAOA-16 (3-reg),Telegate-2D* (KL),qaoa_16_3reg,43.2,40.8,45.6,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-24 (24 qubits),Telegate-2D* (KL),qft_24,1404.0,1404.0,1404.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QAOA-24 (3-reg),Telegate-2D* (KL),qaoa_24_3reg,85.0,82.333,87.667,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-16 Tight (Q=4/core),Telegate-2D* (KL),qft_16_tight,256.0,256.0,256.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-16 (Q=6/core),"JPRT (no burst, BH)",qft_16,99.05,92.349,105.6,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QAOA-16 (3-reg),"JPRT (no burst, BH)",qaoa_16_3reg,32.25,30.35,34.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-24 (24 qubits),"JPRT (no burst, BH)",qft_24,383.167,364.917,401.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QAOA-24 (3-reg),"JPRT (no burst, BH)",qaoa_24_3reg,47.583,44.667,50.583,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-16 Tight (Q=4/core),"JPRT (no burst, BH)",qft_16_tight,219.0,209.5,227.667,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-16 (Q=6/core),"JPRT (no rend., BH)",qft_16,64.0,64.0,64.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QAOA-16 (3-reg),"JPRT (no rend., BH)",qaoa_16_3reg,21.3,20.1,22.4,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-24 (24 qubits),"JPRT (no rend., BH)",qft_24,497.0,497.0,497.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QAOA-24 (3-reg),"JPRT (no rend., BH)",qaoa_24_3reg,40.917,39.667,42.167,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-16 Tight (Q=4/core),"JPRT (no rend., BH)",qft_16_tight,64.0,64.0,64.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-16 (Q=6/core),JPRT Full (KL),qft_16,93.0,87.6,99.3,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QAOA-16 (3-reg),JPRT Full (KL),qaoa_16_3reg,20.2,19.05,21.3,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-24 (24 qubits),JPRT Full (KL),qft_24,396.5,382.167,410.167,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QAOA-24 (3-reg),JPRT Full (KL),qaoa_24_3reg,38.333,36.5,40.5,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-16 Tight (Q=4/core),JPRT Full (KL),qft_16_tight,117.417,114.5,120.417,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-16 (Q=6/core),JPRT Full (BH),qft_16,64.0,64.0,64.0,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QAOA-16 (3-reg),JPRT Full (BH),qaoa_16_3reg,20.35,19.25,21.4,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-24 (24 qubits),JPRT Full (BH),qft_24,358.917,353.583,364.25,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QAOA-24 (3-reg),JPRT Full (BH),qaoa_24_3reg,37.917,36.333,39.417,all_to_all,epr_pairs
+a_forced_cut_epr_symmetric,QFT-16 Tight (Q=4/core),JPRT Full (BH),qft_16_tight,64.0,64.0,64.0,all_to_all,epr_pairs
+b_mwpm_2x2_z,2x2_Z_d3,Static-HH,3,0.00923,0.008656,0.009842,d_eff=3;epr_rd=20,decoded_ler_100k_shots
+b_mwpm_2x2_z,2x2_Z_d5,Static-HH,5,0.00253,0.002237,0.002861,d_eff=5;epr_rd=36,decoded_ler_100k_shots
+b_mwpm_2x2_z,2x2_Z_d7,Static-HH,7,0.00059,0.000457,0.000761,d_eff=7;epr_rd=52,decoded_ler_100k_shots
+b_mwpm_2x2_z,2x2_Z_d3,JPRT Full (un-gated),3,0.01618,0.015416,0.016981,d_eff=2;epr_rd=8,decoded_ler_100k_shots
+b_mwpm_2x2_z,2x2_Z_d5,JPRT Full (un-gated),5,0.00311,0.002783,0.003475,d_eff=3;epr_rd=12,decoded_ler_100k_shots
+b_mwpm_2x2_z,2x2_Z_d7,JPRT Full (un-gated),7,0.00112,0.000931,0.001347,d_eff=4;epr_rd=16,decoded_ler_100k_shots
+b_mwpm_2x2_z,2x2_Z_d3,Telegate-Only,3,0.00348,0.003134,0.003865,d_eff=3;epr_rd=10,decoded_ler_100k_shots
+b_mwpm_2x2_z,2x2_Z_d5,Telegate-Only,5,0.00069,0.000545,0.000873,d_eff=5;epr_rd=18,decoded_ler_100k_shots
+b_mwpm_2x2_z,2x2_Z_d7,Telegate-Only,7,7e-05,3.4e-05,0.000144,d_eff=7;epr_rd=26,decoded_ler_100k_shots
+b_mwpm_2x2_z,2x2_Z_d3,JPRT Hook-Safe,3,0.00254,0.002247,0.002872,d_eff=3;epr_rd=9,decoded_ler_100k_shots
+b_mwpm_2x2_z,2x2_Z_d5,JPRT Hook-Safe,5,0.00057,0.00044,0.000738,d_eff=5;epr_rd=15,decoded_ler_100k_shots
+b_mwpm_2x2_z,2x2_Z_d7,JPRT Hook-Safe,7,4e-05,1.6e-05,0.000103,d_eff=7;epr_rd=21,decoded_ler_100k_shots
+b_mwpm_2x2_z,2x2_Z_d3,Monolithic Ref.,3,0.00045,0.000336,0.000602,d_eff=3;epr_rd=0,decoded_ler_100k_shots
+b_mwpm_2x2_z,2x2_Z_d5,Monolithic Ref.,5,1e-05,2e-06,5.7e-05,d_eff=5;epr_rd=0,decoded_ler_100k_shots
+b_mwpm_2x2_z,2x2_Z_d7,Monolithic Ref.,7,1e-05,2e-06,5.7e-05,d_eff=7;epr_rd=0,decoded_ler_100k_shots
+b_mwpm_4x4_z,4x4_Z_d3,Static-HH,3,0.08467,0.08296,0.086411,d_eff=3;epr_rd=60,decoded_ler_100k_shots
+b_mwpm_4x4_z,4x4_Z_d5,Static-HH,5,0.03485,0.033731,0.036005,d_eff=5;epr_rd=108,decoded_ler_100k_shots
+b_mwpm_4x4_z,4x4_Z_d7,Static-HH,7,0.01377,0.013066,0.014511,d_eff=7;epr_rd=156,decoded_ler_100k_shots
+b_mwpm_4x4_z,4x4_Z_d3,JPRT Full (un-gated),3,0.02699,0.026004,0.028013,d_eff=3;epr_rd=30,decoded_ler_100k_shots
+b_mwpm_4x4_z,4x4_Z_d5,JPRT Full (un-gated),5,0.00889,0.008327,0.009491,d_eff=4;epr_rd=48,decoded_ler_100k_shots
+b_mwpm_4x4_z,4x4_Z_d7,JPRT Full (un-gated),7,0.00261,0.002312,0.002946,d_eff=4;epr_rd=60,decoded_ler_100k_shots
+b_mwpm_4x4_z,4x4_Z_d3,Telegate-Only,3,0.02699,0.026004,0.028013,d_eff=3;epr_rd=30,decoded_ler_100k_shots
+b_mwpm_4x4_z,4x4_Z_d5,Telegate-Only,5,0.00556,0.005118,0.00604,d_eff=5;epr_rd=54,decoded_ler_100k_shots
+b_mwpm_4x4_z,4x4_Z_d7,Telegate-Only,7,0.00089,0.000723,0.001095,d_eff=7;epr_rd=78,decoded_ler_100k_shots
+b_mwpm_4x4_z,4x4_Z_d3,JPRT Hook-Safe,3,0.02699,0.026004,0.028013,d_eff=3;epr_rd=30,decoded_ler_100k_shots
+b_mwpm_4x4_z,4x4_Z_d5,JPRT Hook-Safe,5,0.00458,0.00418,0.005018,d_eff=5;epr_rd=51,decoded_ler_100k_shots
+b_mwpm_4x4_z,4x4_Z_d7,JPRT Hook-Safe,7,0.00064,0.000501,0.000817,d_eff=7;epr_rd=69,decoded_ler_100k_shots
+b_mwpm_4x4_z,4x4_Z_d3,Monolithic Ref.,3,0.00045,0.000336,0.000602,d_eff=3;epr_rd=0,decoded_ler_100k_shots
+b_mwpm_4x4_z,4x4_Z_d5,Monolithic Ref.,5,1e-05,2e-06,5.7e-05,d_eff=5;epr_rd=0,decoded_ler_100k_shots
+b_mwpm_4x4_z,4x4_Z_d7,Monolithic Ref.,7,1e-05,2e-06,5.7e-05,d_eff=7;epr_rd=0,decoded_ler_100k_shots
+c_top_threshold_curves,2x2_Z_hook_safe_d3,JPRT Hook-Safe,0.2,0.00086,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d3,JPRT Hook-Safe,0.5,0.00134,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d3,JPRT Hook-Safe,1.0,0.00254,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d3,JPRT Hook-Safe,2.0,0.00696,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d3,JPRT Hook-Safe,3.0,0.01214,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d3,JPRT Hook-Safe,5.0,0.024,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d3,JPRT Hook-Safe,8.0,0.05322,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d3,JPRT Hook-Safe,10.0,0.07708,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d3,JPRT Hook-Safe,12.0,0.1044,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d3,JPRT Hook-Safe,15.0,0.1513,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d3,JPRT Hook-Safe,18.0,0.19158,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d3,JPRT Hook-Safe,22.0,0.2484,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d5,JPRT Hook-Safe,0.2,0.00012,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d5,JPRT Hook-Safe,0.5,0.00026,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d5,JPRT Hook-Safe,1.0,0.00057,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d5,JPRT Hook-Safe,2.0,0.00132,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d5,JPRT Hook-Safe,3.0,0.0036,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d5,JPRT Hook-Safe,5.0,0.01124,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d5,JPRT Hook-Safe,8.0,0.03524,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d5,JPRT Hook-Safe,10.0,0.05888,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d5,JPRT Hook-Safe,12.0,0.08924,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d5,JPRT Hook-Safe,15.0,0.13686,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d5,JPRT Hook-Safe,18.0,0.19264,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d5,JPRT Hook-Safe,22.0,0.2674,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d7,JPRT Hook-Safe,0.2,2e-05,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d7,JPRT Hook-Safe,0.5,4e-05,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d7,JPRT Hook-Safe,1.0,4e-05,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d7,JPRT Hook-Safe,2.0,0.00036,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d7,JPRT Hook-Safe,3.0,0.00092,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d7,JPRT Hook-Safe,5.0,0.00428,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d7,JPRT Hook-Safe,8.0,0.01934,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d7,JPRT Hook-Safe,10.0,0.03836,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d7,JPRT Hook-Safe,12.0,0.06688,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d7,JPRT Hook-Safe,15.0,0.12486,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d7,JPRT Hook-Safe,18.0,0.19024,,,,seam_infidelity_pct_vs_decoded_ler
+c_top_threshold_curves,2x2_Z_hook_safe_d7,JPRT Hook-Safe,22.0,0.28182,,,,seam_infidelity_pct_vs_decoded_ler
+c_bottom_threshold_rank,2x2_Z_and_4x4_Z,Static-HH,6.7983,7.3194,,,0.932,threshold_2x2_pct_and_4x4_pct
+c_bottom_threshold_rank,2x2_Z_and_4x4_Z,JPRT Full,11.4927,10.7227,,,0.8851,threshold_2x2_pct_and_4x4_pct
+c_bottom_threshold_rank,2x2_Z_and_4x4_Z,Telegate,15.5242,11.3257,,,0.8448,threshold_2x2_pct_and_4x4_pct
+c_bottom_threshold_rank,2x2_Z_and_4x4_Z,Hook-Safe,18.1542,15.6261,,,0.8185,threshold_2x2_pct_and_4x4_pct

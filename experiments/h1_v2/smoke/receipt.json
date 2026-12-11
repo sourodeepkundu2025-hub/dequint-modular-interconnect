@@ -1,0 +1,14 @@
+{
+  "artifact_sha256s": {
+    "PREFLIGHT_FREEZE.json": "2dfb5ad623ee21d8cc7422add34354d07b26881c5b6aa17deabf8708aae0e8b1",
+    "contrasts.json": "186c7acd600a98e9851a44573c665e68765137ba018ac7f9cc90938762a66c35",
+    "raw_runs.jsonl": "69666354b40ed73d441fd6c01d8fe818e479e615c667bcc827944db872e9ae59",
+    "summary.csv": "18e2000cd5bc63a9bf6284b71a0af5a3f6e7991a6074a5487f5d189f02f7cf2a"
+  },
+  "ok": true,
+  "phase": "smoke",
+  "qpu_jobs_submitted": 0,
+  "resource_leaks": 0,
+  "total_runs": 20,
+  "wall_time_s": 34.967173600016395
+}

@@ -1,0 +1,80 @@
+panel,regime,arm_or_mode,x_param,y_value,ci95_lo,ci95_hi,secondary_metric,units
+a_left_boundary,ideal_gate,werner_bbpssw,0.55,0.01415447,,,,rho_star
+a_left_boundary,ideal_gate,werner_bbpssw,0.6,0.02521602,,,,rho_star
+a_left_boundary,ideal_gate,werner_bbpssw,0.65,0.03335238,,,,rho_star
+a_left_boundary,ideal_gate,werner_bbpssw,0.7,0.03862279,,,,rho_star
+a_left_boundary,ideal_gate,werner_bbpssw,0.75,0.04099182,,,,rho_star
+a_left_boundary,ideal_gate,werner_bbpssw,0.8,0.04032925,,,,rho_star
+a_left_boundary,ideal_gate,werner_bbpssw,0.85,0.03639585,,,,rho_star
+a_left_boundary,ideal_gate,werner_bbpssw,0.88,0.03231473,,,,rho_star
+a_left_boundary,ideal_gate,werner_bbpssw,0.9,0.02881038,,,,rho_star
+a_left_boundary,ideal_gate,werner_bbpssw,0.92,0.02463121,,,,rho_star
+a_left_boundary,ideal_gate,werner_bbpssw,0.94,0.01972724,,,,rho_star
+a_left_boundary,ideal_gate,werner_bbpssw,0.95,0.01698517,,,,rho_star
+a_left_boundary,ideal_gate,werner_bbpssw,0.96,0.01403848,,,,rho_star
+a_left_boundary,ideal_gate,werner_bbpssw,0.98,0.00749233,,,,rho_star
+a_left_boundary,ideal_gate,werner_bbpssw,0.99,0.00387074,,,,rho_star
+a_left_boundary,noisy_gate_0.005,werner_bbpssw,0.55,0.01026155,,,,rho_star
+a_left_boundary,noisy_gate_0.005,werner_bbpssw,0.6,0.02121818,,,,rho_star
+a_left_boundary,noisy_gate_0.005,werner_bbpssw,0.65,0.02925077,,,,rho_star
+a_left_boundary,noisy_gate_0.005,werner_bbpssw,0.7,0.03441933,,,,rho_star
+a_left_boundary,noisy_gate_0.005,werner_bbpssw,0.75,0.03668881,,,,rho_star
+a_left_boundary,noisy_gate_0.005,werner_bbpssw,0.8,0.03592892,,,,rho_star
+a_left_boundary,noisy_gate_0.005,werner_bbpssw,0.85,0.03189991,,,,rho_star
+a_left_boundary,noisy_gate_0.005,werner_bbpssw,0.88,0.02776181,,,,rho_star
+a_left_boundary,noisy_gate_0.005,werner_bbpssw,0.9,0.02421939,,,,rho_star
+a_left_boundary,noisy_gate_0.005,werner_bbpssw,0.92,0.02000193,,,,rho_star
+a_left_boundary,noisy_gate_0.005,werner_bbpssw,0.94,0.01505921,,,,rho_star
+a_left_boundary,noisy_gate_0.005,werner_bbpssw,0.95,0.01229751,,,,rho_star
+a_left_boundary,noisy_gate_0.005,werner_bbpssw,0.96,0.00933099,,,,rho_star
+a_left_boundary,noisy_gate_0.005,werner_bbpssw,0.98,0.00274432,,,,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,phase_aligned_dejmps,0.85,0.08708763,,,0.915393,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,phase_aligned_dejmps,0.9,0.06695883,,,0.940032,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,phase_aligned_dejmps,0.92,0.05730311,,,0.949888,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,phase_aligned_dejmps,0.95,0.04052101,,,0.964671,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,phase_aligned_dejmps,0.98,0.02006317,,,0.979454,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,phase_aligned_dejmps,1.0,0.00356327,,,0.98931,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,werner_twirled_bbpssw,0.85,0.02367564,,,0.915393,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,werner_twirled_bbpssw,0.9,0.01777112,,,0.940032,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,werner_twirled_bbpssw,0.92,0.015083,,,0.949888,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,werner_twirled_bbpssw,0.95,0.01067253,,,0.964671,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,werner_twirled_bbpssw,0.98,0.00577537,,,0.979454,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,werner_twirled_bbpssw,1.0,0.00221928,,,0.98931,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,untwirled_bbpssw,0.85,0.0,,,0.915393,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,untwirled_bbpssw,0.9,0.0,,,0.940032,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,untwirled_bbpssw,0.92,0.0,,,0.949888,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,untwirled_bbpssw,0.95,0.0,,,0.964671,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,untwirled_bbpssw,0.98,0.0,,,0.979454,rho_star
+a_right_finite_hom,p_dark_1e-4_eloc_0.002,untwirled_bbpssw,1.0,0.00126398,,,0.98931,rho_star
+b_goodput_epr,Slow/Low (F₀=0.70),Always Raw,0,0.0,0.0,0.0,685.75,qualified_pct_and_attempts
+b_goodput_epr,"Border-F₀ (0.92, ideal)",Always Raw,1,19.8958,17.2917,22.3958,683.55,qualified_pct_and_attempts
+b_goodput_epr,"Congested (0.95, ideal)",Always Raw,2,20.2083,17.6042,22.7083,707.1,qualified_pct_and_attempts
+b_goodput_epr,"Congested (V=0.95, 10⁻⁴)",Always Raw,3,20.1042,17.5,22.6042,707.0,qualified_pct_and_attempts
+b_goodput_epr,"Uncongested (V=0.95, 10⁻⁴)",Always Raw,4,40.3125,36.7708,43.8542,683.45,qualified_pct_and_attempts
+b_goodput_epr,Slow/Low (F₀=0.70),Uncond. BBPSSW,0,0.0,0.0,0.0,1677.1,qualified_pct_and_attempts
+b_goodput_epr,"Border-F₀ (0.92, ideal)",Uncond. BBPSSW,1,19.375,16.7708,21.9792,1558.75,qualified_pct_and_attempts
+b_goodput_epr,"Congested (0.95, ideal)",Uncond. BBPSSW,2,35.2083,31.25,39.1667,1521.15,qualified_pct_and_attempts
+b_goodput_epr,"Congested (V=0.95, 10⁻⁴)",Uncond. BBPSSW,3,18.3333,15.7292,20.8333,1576.45,qualified_pct_and_attempts
+b_goodput_epr,"Uncongested (V=0.95, 10⁻⁴)",Uncond. BBPSSW,4,46.7708,43.8542,49.6875,1481.7,qualified_pct_and_attempts
+b_goodput_epr,Slow/Low (F₀=0.70),Gated BBPSSW,0,0.0,0.0,0.0,0.0,qualified_pct_and_attempts
+b_goodput_epr,"Border-F₀ (0.92, ideal)",Gated BBPSSW,1,20.0,17.3958,22.6042,49.8,qualified_pct_and_attempts
+b_goodput_epr,"Congested (0.95, ideal)",Gated BBPSSW,2,43.75,40.9375,46.5625,365.35,qualified_pct_and_attempts
+b_goodput_epr,"Congested (V=0.95, 10⁻⁴)",Gated BBPSSW,3,20.1042,17.5,22.6042,48.85,qualified_pct_and_attempts
+b_goodput_epr,"Uncongested (V=0.95, 10⁻⁴)",Gated BBPSSW,4,46.7708,43.9583,49.5833,365.95,qualified_pct_and_attempts
+b_goodput_epr,"Congested (0.95, ideal)",Gated DEJMPS,2,46.1458,43.2292,49.0625,365.45,qualified_pct_and_attempts
+b_goodput_epr,"Congested (V=0.95, 10⁻⁴)",Gated DEJMPS,3,40.625,37.8125,43.4375,381.3,qualified_pct_and_attempts
+b_goodput_epr,"Uncongested (V=0.95, 10⁻⁴)",Gated DEJMPS,4,86.4583,84.0625,88.75,1402.2,qualified_pct_and_attempts
+c_robustness,4×4 Congested (ideal gate),gated_vs_raw,6,23.5417,21.3542,25.8333,-75.98,delta_pp_and_epr_rom_pct
+c_robustness,4×4 Congested (ideal gate),gated_vs_uncond,6,8.5417,6.25,10.8333,-75.98,delta_pp_and_epr_rom_pct
+c_robustness,4×4 Uncongested (ideal gate),gated_vs_raw,5,23.6458,21.5625,25.7292,-75.39,delta_pp_and_epr_rom_pct
+c_robustness,4×4 Uncongested (ideal gate),gated_vs_uncond,5,0.2083,-0.3125,0.7292,-75.39,delta_pp_and_epr_rom_pct
+c_robustness,Noisy CNOT (gate err 0.002),gated_vs_raw,4,23.6111,21.5278,25.8681,-75.55,delta_pp_and_epr_rom_pct
+c_robustness,Noisy CNOT (gate err 0.002),gated_vs_uncond,4,0.6944,0.1736,1.2153,-75.55,delta_pp_and_epr_rom_pct
+c_robustness,Noisy CNOT (gate err 0.005),gated_vs_raw,3,18.75,16.4931,21.0069,-75.46,delta_pp_and_epr_rom_pct
+c_robustness,Noisy CNOT (gate err 0.005),gated_vs_uncond,3,0.6944,-0.3472,1.5625,-75.46,delta_pp_and_epr_rom_pct
+c_robustness,T₂ Miscalibration (−15%),gated_vs_raw,2,25.1736,22.7431,27.6042,-75.5,delta_pp_and_epr_rom_pct
+c_robustness,T₂ Miscalibration (−15%),gated_vs_uncond,2,0.5208,0.0,1.0417,-75.5,delta_pp_and_epr_rom_pct
+c_robustness,T₂ Miscalibration (+15%),gated_vs_raw,1,25.1736,22.7431,27.6042,-75.5,delta_pp_and_epr_rom_pct
+c_robustness,T₂ Miscalibration (+15%),gated_vs_uncond,1,0.5208,0.0,1.0417,-75.5,delta_pp_and_epr_rom_pct
+c_robustness,8×8 Mesh Scale (F₀ = 0.95),gated_vs_raw,0,8.5069,7.1181,10.0694,-95.54,delta_pp_and_epr_rom_pct
+c_robustness,8×8 Mesh Scale (F₀ = 0.95),gated_vs_uncond,0,0.1736,-0.3472,0.6944,-95.54,delta_pp_and_epr_rom_pct

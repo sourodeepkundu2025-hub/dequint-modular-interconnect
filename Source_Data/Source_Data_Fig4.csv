@@ -1,0 +1,71 @@
+panel,mesh_or_skew,architecture,x_value,y_value,ci95_lo,ci95_hi,extra_value,units
+a_loss_sweep,4x4_hotspot,Tiered Hybrid,0.0,44.1667,39.6875,48.75,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Tiered Hybrid,0.25,35.4167,31.0417,39.8958,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Tiered Hybrid,0.5,27.3958,23.9583,31.2526,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Tiered Hybrid,1.0,21.25,18.8542,23.75,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Tiered Hybrid,1.5,15.1042,12.6736,17.8819,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Per-Link,0.0,32.1875,28.3333,36.3542,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Per-Link,0.25,32.1875,28.3333,36.3542,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Per-Link,0.5,32.1875,28.3333,36.3542,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Per-Link,1.0,32.1875,28.3333,36.3542,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Per-Link,1.5,32.8125,27.7778,38.3681,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Regional Pool,0.0,44.8958,40.8333,48.8542,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Regional Pool,0.25,22.7083,19.0625,26.5625,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Regional Pool,0.5,10.2083,8.0208,12.6042,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Regional Pool,1.0,4.0625,3.0208,5.2083,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Regional Pool,1.5,1.7361,0.6944,2.7778,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Global Pool,0.0,42.9167,38.75,46.9792,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Global Pool,0.25,14.6875,11.6667,17.8125,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Global Pool,0.5,6.875,5.2083,8.6458,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Global Pool,1.0,1.5625,0.8333,2.3958,,dB_per_stage_vs_qualified_pct
+a_loss_sweep,4x4_hotspot,Global Pool,1.5,0.5208,0.0,1.3889,,dB_per_stage_vs_qualified_pct
+b_kstage_crossover,8x8_zipf_tiered,1x2,2,0.625,,,1.25,k_stages_vs_l_stage_star_and_L_arm_star_dB
+b_kstage_crossover,8x8_zipf_tiered,2x2,3,0.457143,,,1.371429,k_stages_vs_l_stage_star_and_L_arm_star_dB
+b_kstage_crossover,8x8_zipf_tiered,2x4,4,0.34,,,1.36,k_stages_vs_l_stage_star_and_L_arm_star_dB
+b_kstage_crossover,8x8_zipf_tiered,4x4,5,0.276316,,,1.381579,k_stages_vs_l_stage_star_and_L_arm_star_dB
+b_kstage_crossover,8x8_zipf_tiered,4x8,6,0.211765,,,1.270588,k_stages_vs_l_stage_star_and_L_arm_star_dB
+b_kstage_crossover,8x8_zipf_tiered,global_tiered,7,0.19359,,,1.355128,k_stages_vs_l_stage_star_and_L_arm_star_dB
+b_kstage_crossover,4x4_zipf_tiered,1x2,2,0.47551,,,0.95102,k_stages_vs_l_stage_star_and_L_arm_star_dB
+b_kstage_crossover,4x4_zipf_tiered,2x2,3,0.457143,,,1.371429,k_stages_vs_l_stage_star_and_L_arm_star_dB
+b_kstage_crossover,4x4_zipf_tiered,2x4,4,0.323684,,,1.294737,k_stages_vs_l_stage_star_and_L_arm_star_dB
+b_kstage_crossover,4x4_zipf_tiered,4x4_global_tiered,5,0.235714,,,1.178571,k_stages_vs_l_stage_star_and_L_arm_star_dB
+b_kstage_crossover,8x8_zipf_pure_global,pure_global_pool,8,0.071495,,,0.571963,k_stages_vs_l_stage_star_and_L_arm_star_dB
+b_kstage_crossover,4x4_zipf_pure_global,pure_global_pool,6,0.120423,,,0.722535,k_stages_vs_l_stage_star_and_L_arm_star_dB
+c_left_skew_bars,m4_2E_zipf_1.5_l0p25dB,Tiered Hybrid,4×4 Zipf,31.875,28.6458,35.3125,,qualified_goodput_pct
+c_left_skew_bars,m4_2E_hotspot_4core_l0p25dB,Tiered Hybrid,4×4 Hot.,35.4167,31.0417,39.8958,,qualified_goodput_pct
+c_left_skew_bars,m4_2E_uniform_l0p5dB,Tiered Hybrid,4×4 Unif.,22.9167,19.2708,26.5625,,qualified_goodput_pct
+c_left_skew_bars,m4_2E_zipf_1.5_l0p5dB,Tiered Hybrid,4×4 Zipf,24.6875,21.5625,28.125,,qualified_goodput_pct
+c_left_skew_bars,m8_2E_uniform_l0p5dB,Tiered Hybrid,8×8 Unif.,12.8472,9.5486,15.9722,,qualified_goodput_pct
+c_left_skew_bars,m8_2E_hotspot_4core_l0p5dB,Tiered Hybrid,8×8 Hot.,19.2708,16.8403,21.7014,,qualified_goodput_pct
+c_left_skew_bars,m4_2E_zipf_1.5_l0p25dB,Per-Link,4×4 Zipf,25.7292,22.9167,28.9583,,qualified_goodput_pct
+c_left_skew_bars,m4_2E_hotspot_4core_l0p25dB,Per-Link,4×4 Hot.,32.1875,28.3333,36.3542,,qualified_goodput_pct
+c_left_skew_bars,m4_2E_uniform_l0p5dB,Per-Link,4×4 Unif.,28.9583,25.1042,32.7083,,qualified_goodput_pct
+c_left_skew_bars,m4_2E_zipf_1.5_l0p5dB,Per-Link,4×4 Zipf,25.7292,22.9167,28.9583,,qualified_goodput_pct
+c_left_skew_bars,m8_2E_uniform_l0p5dB,Per-Link,8×8 Unif.,13.8889,10.9375,16.8403,,qualified_goodput_pct
+c_left_skew_bars,m8_2E_hotspot_4core_l0p5dB,Per-Link,8×8 Hot.,22.5694,18.75,26.3889,,qualified_goodput_pct
+c_left_skew_bars,m4_2E_zipf_1.5_l0p25dB,Regional Pool,4×4 Zipf,21.0417,18.4375,23.6458,,qualified_goodput_pct
+c_left_skew_bars,m4_2E_hotspot_4core_l0p25dB,Regional Pool,4×4 Hot.,22.7083,19.0625,26.5625,,qualified_goodput_pct
+c_left_skew_bars,m4_2E_uniform_l0p5dB,Regional Pool,4×4 Unif.,12.3958,10.0,14.5833,,qualified_goodput_pct
+c_left_skew_bars,m4_2E_zipf_1.5_l0p5dB,Regional Pool,4×4 Zipf,11.875,9.5833,14.375,,qualified_goodput_pct
+c_left_skew_bars,m8_2E_uniform_l0p5dB,Regional Pool,8×8 Unif.,5.7292,3.8194,7.9861,,qualified_goodput_pct
+c_left_skew_bars,m8_2E_hotspot_4core_l0p5dB,Regional Pool,8×8 Hot.,9.0278,7.1181,10.9375,,qualified_goodput_pct
+c_left_skew_bars,m4_2E_zipf_1.5_l0p25dB,Global Pool,4×4 Zipf,14.5833,12.2917,17.0833,,qualified_goodput_pct
+c_left_skew_bars,m4_2E_hotspot_4core_l0p25dB,Global Pool,4×4 Hot.,14.6875,11.6667,17.8125,,qualified_goodput_pct
+c_left_skew_bars,m4_2E_uniform_l0p5dB,Global Pool,4×4 Unif.,7.5,5.8333,9.2708,,qualified_goodput_pct
+c_left_skew_bars,m4_2E_zipf_1.5_l0p5dB,Global Pool,4×4 Zipf,8.0208,6.25,10.0,,qualified_goodput_pct
+c_left_skew_bars,m8_2E_uniform_l0p5dB,Global Pool,8×8 Unif.,0.8681,0.1736,1.7361,,qualified_goodput_pct
+c_left_skew_bars,m8_2E_hotspot_4core_l0p5dB,Global Pool,8×8 Hot.,3.2986,1.7361,4.8611,,qualified_goodput_pct
+c_right_pareto_0p25dB,4x4_zipf_1.5,per_link,1.63802,25.7292,,,0,latency_ms_vs_qualified_pct
+c_right_pareto_0p25dB,4x4_zipf_1.5,1x2,1.38455,31.4583,,,2,latency_ms_vs_qualified_pct
+c_right_pareto_0p25dB,4x4_zipf_1.5,2x2,1.34644,31.875,,,3,latency_ms_vs_qualified_pct
+c_right_pareto_0p25dB,4x4_zipf_1.5,2x4,1.49299,27.1875,,,4,latency_ms_vs_qualified_pct
+c_right_pareto_0p25dB,4x4_zipf_1.5,4x4_global_tiered,1.60956,25.0,,,5,latency_ms_vs_qualified_pct
+c_right_pareto_0p25dB,4x4_zipf_1.5,pure_global_pool,2.23257,14.5833,,,6,latency_ms_vs_qualified_pct
+c_right_pareto_0p25dB,8x8_zipf_1.5,per_link,1.63684,22.7431,,,0,latency_ms_vs_qualified_pct
+c_right_pareto_0p25dB,8x8_zipf_1.5,1x2,1.48798,27.6042,,,2,latency_ms_vs_qualified_pct
+c_right_pareto_0p25dB,8x8_zipf_1.5,2x2,1.47518,27.7778,,,3,latency_ms_vs_qualified_pct
+c_right_pareto_0p25dB,8x8_zipf_1.5,2x4,1.56931,25.8681,,,4,latency_ms_vs_qualified_pct
+c_right_pareto_0p25dB,8x8_zipf_1.5,4x4,1.69627,23.6111,,,5,latency_ms_vs_qualified_pct
+c_right_pareto_0p25dB,8x8_zipf_1.5,4x8,1.763,20.4861,,,6,latency_ms_vs_qualified_pct
+c_right_pareto_0p25dB,8x8_zipf_1.5,global_tiered,1.8524,18.9236,,,7,latency_ms_vs_qualified_pct
+c_right_pareto_0p25dB,8x8_zipf_1.5,pure_global_pool,2.76974,7.6389,,,8,latency_ms_vs_qualified_pct

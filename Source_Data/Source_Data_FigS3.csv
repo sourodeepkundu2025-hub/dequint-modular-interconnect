@@ -1,0 +1,141 @@
+panel,group,item,x_value,y_value,extra_1,extra_2,units
+a_rf_sinr_contour,eta=0.15,r=1cm,1.0,21.5874,22.1891,4.269e-31,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.15,r=2cm,2.0,19.7762,21.5874,2.466e-20,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.15,r=3cm,3.0,17.8217,20.7394,9.144e-13,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.15,r=4cm,4.0,16.0396,19.7762,2.972e-08,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.15,r=5cm,5.0,14.4779,18.7871,1.520e-05,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.15,r=6cm,6.0,13.1134,17.8217,7.709e-04,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.15,r=7cm,7.0,11.9121,16.9031,1.033e-02,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.15,r=8cm,8.0,10.844,16.0396,6.107e-02,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.15,r=9cm,9.0,9.8849,15.2321,2.063e-01,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.15,r=10cm,10.0,9.0162,14.4779,4.558e-01,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.30,r=1cm,1.0,22.1891,22.3535,8.915e-36,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.30,r=2cm,2.0,21.5874,22.1891,4.269e-31,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.30,r=3cm,3.0,20.7394,21.9282,1.672e-25,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.30,r=4cm,4.0,19.7762,21.5874,2.466e-20,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.30,r=5cm,5.0,18.7871,21.1852,4.373e-16,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.30,r=6cm,6.0,17.8217,20.7394,9.144e-13,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.30,r=7cm,7.0,16.9031,20.2656,3.255e-10,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.30,r=8cm,8.0,16.0396,19.7762,2.972e-08,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.30,r=9cm,9.0,15.2321,19.281,9.810e-07,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.30,r=10cm,10.0,14.4779,18.7871,1.520e-05,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.50,r=1cm,1.0,22.329,22.3894,5.840e-37,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.50,r=2cm,2.0,22.0954,22.329,5.266e-35,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.50,r=3cm,3.0,21.7321,22.2301,3.654e-32,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.50,r=4cm,4.0,21.2697,22.0954,7.141e-29,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.50,r=5cm,5.0,20.7394,21.9282,1.672e-25,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.50,r=6cm,6.0,20.1686,21.7321,2.645e-22,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.50,r=7cm,7.0,19.5783,21.5113,2.089e-19,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.50,r=8cm,8.0,18.9841,21.2697,7.394e-17,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.50,r=9cm,9.0,18.3964,21.0112,1.183e-14,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.50,r=10cm,10.0,17.8217,20.7394,9.144e-13,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.77,r=1cm,1.0,22.3755,22.4011,2.314e-37,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.77,r=2cm,2.0,22.2744,22.3755,1.709e-36,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.77,r=3cm,3.0,22.111,22.3331,3.930e-35,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.77,r=4cm,4.0,21.8921,22.2744,2.191e-33,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.77,r=5cm,5.0,21.626,22.2001,2.234e-31,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.77,r=6cm,6.0,21.3214,22.111,3.182e-29,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.77,r=7cm,7.0,20.987,22.008,5.021e-27,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.77,r=8cm,8.0,20.6307,21.8921,7.335e-25,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.77,r=9cm,9.0,20.2593,21.7644,8.742e-23,sinr_6ghz_and_1p5ghz_db
+a_rf_sinr_contour,eta=0.77,r=10cm,10.0,19.8786,21.626,7.846e-21,sinr_6ghz_and_1p5ghz_db
+b_lna_sensitivity,"η=0.77, 6 GHz",T_LNA=15K,15.0,20.8146,5.889e-26,True,lna_temp_k_vs_sinr_db
+b_lna_sensitivity,"η=0.77, 6 GHz",T_LNA=30K,30.0,19.8786,7.846e-21,True,lna_temp_k_vs_sinr_db
+b_lna_sensitivity,"η=0.77, 6 GHz",T_LNA=80K,80.0,17.7136,1.948e-12,True,lna_temp_k_vs_sinr_db
+b_lna_sensitivity,"η=0.30, 6 GHz",T_LNA=15K,15.0,16.4727,3.446e-09,True,lna_temp_k_vs_sinr_db
+b_lna_sensitivity,"η=0.30, 6 GHz",T_LNA=30K,30.0,14.4779,1.520e-05,True,lna_temp_k_vs_sinr_db
+b_lna_sensitivity,"η=0.30, 6 GHz",T_LNA=80K,80.0,10.9994,4.849e-02,False,lna_temp_k_vs_sinr_db
+b_lna_sensitivity,"η=0.15, 1.5 GHz",T_LNA=15K,15.0,16.4727,3.446e-09,True,lna_temp_k_vs_sinr_db
+b_lna_sensitivity,"η=0.15, 1.5 GHz",T_LNA=30K,30.0,14.4779,1.520e-05,True,lna_temp_k_vs_sinr_db
+b_lna_sensitivity,"η=0.15, 1.5 GHz",T_LNA=80K,80.0,10.9994,4.849e-02,False,lna_temp_k_vs_sinr_db
+b_lna_sensitivity,"η=0.15, 6 GHz",T_LNA=15K,15.0,11.3734,2.680e-02,False,lna_temp_k_vs_sinr_db
+b_lna_sensitivity,"η=0.15, 6 GHz",T_LNA=30K,30.0,9.0162,4.558e-01,False,lna_temp_k_vs_sinr_db
+b_lna_sensitivity,"η=0.15, 6 GHz",T_LNA=80K,80.0,5.2209,9.999e-01,False,lna_temp_k_vs_sinr_db
+c_76_metric_parity,Purification,fast_crossover95_congested:always_purify:completion_rate,1.0,1.0,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,fast_crossover95_congested:always_purify:quality_qualified_rate,0.3520833333333333,0.37083333333333335,0.21012,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,fast_crossover95_congested:always_purify:mean_completed_process_fidelity,0.8713529052659453,0.87210457994618,0.34881,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,fast_crossover95_congested:always_purify:mean_completed_latency_s,0.0003649741922297845,0.00035813935900511464,0.45238,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,fast_crossover95_congested:always_purify:attempts,1521.15,1517.05,0.4091,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,fast_crossover95_congested:always_raw:completion_rate,1.0,1.0,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,fast_crossover95_congested:always_raw:quality_qualified_rate,0.20208333333333334,0.20208333333333334,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,fast_crossover95_congested:always_raw:mean_completed_process_fidelity,0.8604451930911233,0.8605115713834659,0.78413,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,fast_crossover95_congested:always_raw:mean_completed_latency_s,0.0001266871173735345,0.00012537107577476913,0.84082,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,fast_crossover95_congested:always_raw:attempts,707.1,700.0,0.62151,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,fast_crossover95_congested:joint_gate_plus_admission:completion_rate,0.4854166666666667,0.4854166666666667,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,fast_crossover95_congested:joint_gate_plus_admission:quality_qualified_rate,0.4375,0.4385416666666667,0.6698,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,fast_crossover95_congested:joint_gate_plus_admission:mean_completed_process_fidelity,0.9225972845314381,0.922468973280718,0.75617,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,fast_crossover95_congested:joint_gate_plus_admission:mean_completed_latency_s,0.0001230898547364949,0.0001249942250235103,0.59582,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,fast_crossover95_congested:joint_gate_plus_admission:attempts,365.35,368.8,0.67422,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,slow_lowF:always_purify:completion_rate,0.5791666666666666,0.575,0.85957,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,slow_lowF:always_purify:quality_qualified_rate,0.0,0.0,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,slow_lowF:always_purify:mean_completed_process_fidelity,0.3764475431312794,0.3764189957645753,0.98544,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,slow_lowF:always_purify:mean_completed_latency_s,0.005345100310210469,0.005321994384707619,0.78413,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,slow_lowF:always_purify:attempts,1677.1,1673.75,0.92728,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,slow_lowF:always_raw:completion_rate,1.0,0.9989583333333332,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,slow_lowF:always_raw:quality_qualified_rate,0.0,0.0,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,slow_lowF:always_raw:mean_completed_process_fidelity,0.39264353273856223,0.3909725718104663,0.43043,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,slow_lowF:always_raw:mean_completed_latency_s,0.0016269151218295547,0.001700570240746844,0.36828,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,slow_lowF:always_raw:attempts,685.75,701.0,0.24549,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,slow_lowF:joint_gate_plus_admission:completion_rate,0.0,0.0,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,slow_lowF:joint_gate_plus_admission:quality_qualified_rate,0.0,0.0,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Purification,slow_lowF:joint_gate_plus_admission:attempts,0.0,0.0,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p0dB:pure_global_pool:completion_rate,0.9979166666666666,0.9989583333333332,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p0dB:pure_global_pool:quality_qualified_rate,0.4354166666666666,0.4333333333333334,0.92171,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p0dB:pure_global_pool:mean_completed_process_fidelity,0.8813798096228493,0.8818617288445971,0.59582,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p0dB:pure_global_pool:mean_completed_latency_s,0.0010595530414468377,0.001053525284013051,0.59582,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p0dB:pure_per_link:completion_rate,0.9875,0.9895833333333333,0.82031,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p0dB:pure_per_link:quality_qualified_rate,0.25729166666666664,0.2510416666666667,0.70188,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p0dB:pure_per_link:mean_completed_process_fidelity,0.8387261653490773,0.8427710791060485,0.49801,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p0dB:pure_per_link:mean_completed_latency_s,0.0016380249456821034,0.0015797023294771655,0.54588,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p0dB:tiered_hybrid:completion_rate,0.9979166666666666,1.0,0.5,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p0dB:tiered_hybrid:quality_qualified_rate,0.4427083333333333,0.4489583333333333,0.79825,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p0dB:tiered_hybrid:mean_completed_process_fidelity,0.8815686936553873,0.8856748068619952,0.20245,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p0dB:tiered_hybrid:mean_completed_latency_s,0.001057394047180326,0.0010026860723778308,0.21617,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p25dB:pure_global_pool:completion_rate,0.9156250000000001,0.915625,0.70188,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p25dB:pure_global_pool:quality_qualified_rate,0.14583333333333331,0.14687500000000003,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p25dB:pure_global_pool:mean_completed_process_fidelity,0.7974334028949889,0.7991010786231267,0.78413,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p25dB:pure_global_pool:mean_completed_latency_s,0.0022325704263592805,0.002205601465474798,0.64766,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p25dB:pure_per_link:completion_rate,0.9875,0.9895833333333333,0.82031,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p25dB:pure_per_link:quality_qualified_rate,0.25729166666666664,0.2510416666666667,0.70188,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p25dB:pure_per_link:mean_completed_process_fidelity,0.8387261653490773,0.8427710791060485,0.49801,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p25dB:pure_per_link:mean_completed_latency_s,0.0016380249456821034,0.0015797023294771655,0.54588,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p25dB:tiered_hybrid:completion_rate,0.9979166666666666,0.9979166666666666,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p25dB:tiered_hybrid:quality_qualified_rate,0.31875,0.3447916666666666,0.36922,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p25dB:tiered_hybrid:mean_completed_process_fidelity,0.8595048029386791,0.8645456456791292,0.11399,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p25dB:tiered_hybrid:mean_completed_latency_s,0.0013464440801691556,0.001285341525743571,0.11399,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p5dB:pure_global_pool:completion_rate,0.5229166666666667,0.5093750000000001,0.49801,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p5dB:pure_global_pool:quality_qualified_rate,0.08020833333333333,0.06875,0.46829,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p5dB:pure_global_pool:mean_completed_process_fidelity,0.7632720395993597,0.7592234273774173,0.75617,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p5dB:pure_global_pool:mean_completed_latency_s,0.0027990166918952443,0.0028607566160787517,0.67422,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p5dB:pure_per_link:completion_rate,0.9875,0.9895833333333333,0.82031,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p5dB:pure_per_link:quality_qualified_rate,0.25729166666666664,0.2510416666666667,0.70188,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p5dB:pure_per_link:mean_completed_process_fidelity,0.8387261653490773,0.8427710791060485,0.49801,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p5dB:pure_per_link:mean_completed_latency_s,0.0016380249456821034,0.0015797023294771655,0.54588,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p5dB:tiered_hybrid:completion_rate,0.9854166666666666,0.9864583333333332,0.76465,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p5dB:tiered_hybrid:quality_qualified_rate,0.246875,0.2479166666666667,1.0,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p5dB:tiered_hybrid:mean_completed_process_fidelity,0.8369412910983138,0.8396212958388312,0.4091,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,Hybrid BSM,m4_2E_zipf_1.5_l0p5dB:tiered_hybrid:mean_completed_latency_s,0.001659881538045122,0.0016247684314201166,0.45238,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,FDMA WiNoC,1hop_4x4_2mhz_1hop:winoc_1ch_all:completion_rate,1.0,1.0,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,FDMA WiNoC,1hop_4x4_2mhz_1hop:winoc_1ch_all:mean_completed_latency_s,1.2342745949205462e-05,1.297056635017779e-05,0.09731,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,FDMA WiNoC,1hop_4x4_2mhz_1hop:winoc_1ch_all:mean_classical_msg_latency_s,2.618051349779494e-08,2.663684227560396e-08,0.03623,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,FDMA WiNoC,1hop_4x4_2mhz_1hop:wired_xy:completion_rate,1.0,1.0,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,FDMA WiNoC,1hop_4x4_2mhz_1hop:wired_xy:mean_completed_latency_s,1.1814783797122131e-05,1.2448387976807731e-05,0.05826,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,FDMA WiNoC,1hop_4x4_2mhz_1hop:wired_xy:mean_classical_msg_latency_s,6.328031760567184e-09,6.319775654446202e-09,0.13362,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,FDMA WiNoC,m8_2mhz_bg50k:hybrid_plane_sep_fdma8:completion_rate,1.0,1.0,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,FDMA WiNoC,m8_2mhz_bg50k:hybrid_plane_sep_fdma8:mean_completed_latency_s,2.1142413516913797e-05,2.182876820207339e-05,0.17685,False,sequence_mean_vs_simpy_mean
+c_76_metric_parity,FDMA WiNoC,m8_2mhz_bg50k:hybrid_plane_sep_fdma8:mean_classical_msg_latency_s,3.1591464299360684e-08,3.128983570814775e-08,0.54588,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,FDMA WiNoC,m8_2mhz_bg50k:wired_xy:completion_rate,1.0,1.0,1.0,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,FDMA WiNoC,m8_2mhz_bg50k:wired_xy:mean_completed_latency_s,2.1168685523163796e-05,2.14627307328066e-05,0.54588,True,sequence_mean_vs_simpy_mean
+c_76_metric_parity,FDMA WiNoC,m8_2mhz_bg50k:wired_xy:mean_classical_msg_latency_s,8.268804946335759e-08,8.176034154042067e-08,0.49801,True,sequence_mean_vs_simpy_mean
+d_native_bk_darkcount,Base F=0.99,R_dark=0Hz,0.0,0.99,0.99,0.22,dark_count_hz_vs_native_and_micro_fidelity
+d_native_bk_darkcount,Base F=0.99,R_dark=1000Hz,1000.0,0.99,0.989931,0.168,dark_count_hz_vs_native_and_micro_fidelity
+d_native_bk_darkcount,Base F=0.99,R_dark=10000Hz,10000.0,0.99,0.98931,0.192,dark_count_hz_vs_native_and_micro_fidelity
+d_native_bk_darkcount,Base F=0.99,R_dark=100000Hz,100000.0,0.99,0.983145,0.156,dark_count_hz_vs_native_and_micro_fidelity
+d_native_bk_darkcount,Base F=0.95,R_dark=0Hz,0.0,0.95,0.95,0.18,dark_count_hz_vs_native_and_micro_fidelity
+d_native_bk_darkcount,Base F=0.95,R_dark=1000Hz,1000.0,0.95,0.949935,0.18,dark_count_hz_vs_native_and_micro_fidelity
+d_native_bk_darkcount,Base F=0.95,R_dark=10000Hz,10000.0,0.95,0.949347,0.216,dark_count_hz_vs_native_and_micro_fidelity
+d_native_bk_darkcount,Base F=0.95,R_dark=100000Hz,100000.0,0.95,0.943515,0.224,dark_count_hz_vs_native_and_micro_fidelity
+d_native_bk_darkcount,Base F=0.90,R_dark=0Hz,0.0,0.9,0.9,0.172,dark_count_hz_vs_native_and_micro_fidelity
+d_native_bk_darkcount,Base F=0.90,R_dark=1000Hz,1000.0,0.9,0.899939,0.192,dark_count_hz_vs_native_and_micro_fidelity
+d_native_bk_darkcount,Base F=0.90,R_dark=10000Hz,10000.0,0.9,0.899394,0.172,dark_count_hz_vs_native_and_micro_fidelity
+d_native_bk_darkcount,Base F=0.90,R_dark=100000Hz,100000.0,0.9,0.893979,0.112,dark_count_hz_vs_native_and_micro_fidelity

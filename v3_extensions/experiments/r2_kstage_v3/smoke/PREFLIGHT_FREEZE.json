@@ -1,0 +1,177 @@
+{
+  "cells": [
+    {
+      "arrival_rate": 30000.0,
+      "capacity_multiplier": 2,
+      "cell_id": "m4_2E_zipf_1.5_l0p00dB",
+      "deadline_s": 0.005,
+      "excitation_rate_hz": 20000.0,
+      "mesh_side": 4,
+      "raw_bell_fidelity": 0.99,
+      "reconfig_delay_s": 0.0,
+      "requests": 24,
+      "seeds_kind": "confirm",
+      "skew_mode": "zipf_1.5",
+      "stage_loss_db": 0.0
+    },
+    {
+      "arrival_rate": 30000.0,
+      "capacity_multiplier": 2,
+      "cell_id": "m4_2E_zipf_1.5_l0p25dB",
+      "deadline_s": 0.005,
+      "excitation_rate_hz": 20000.0,
+      "mesh_side": 4,
+      "raw_bell_fidelity": 0.99,
+      "reconfig_delay_s": 1e-08,
+      "requests": 24,
+      "seeds_kind": "confirm",
+      "skew_mode": "zipf_1.5",
+      "stage_loss_db": 0.25
+    },
+    {
+      "arrival_rate": 30000.0,
+      "capacity_multiplier": 2,
+      "cell_id": "m4_2E_zipf_1.5_l0p50dB",
+      "deadline_s": 0.005,
+      "excitation_rate_hz": 20000.0,
+      "mesh_side": 4,
+      "raw_bell_fidelity": 0.99,
+      "reconfig_delay_s": 1e-08,
+      "requests": 24,
+      "seeds_kind": "confirm",
+      "skew_mode": "zipf_1.5",
+      "stage_loss_db": 0.5
+    },
+    {
+      "arrival_rate": 30000.0,
+      "capacity_multiplier": 2,
+      "cell_id": "m4_2E_zipf_1.5_l1p00dB",
+      "deadline_s": 0.005,
+      "excitation_rate_hz": 20000.0,
+      "mesh_side": 4,
+      "raw_bell_fidelity": 0.99,
+      "reconfig_delay_s": 1e-08,
+      "requests": 24,
+      "seeds_kind": "confirm",
+      "skew_mode": "zipf_1.5",
+      "stage_loss_db": 1.0
+    },
+    {
+      "arrival_rate": 40000.0,
+      "capacity_multiplier": 2,
+      "cell_id": "m8_2E_zipf_1.5_l0p00dB",
+      "deadline_s": 0.005,
+      "excitation_rate_hz": 20000.0,
+      "mesh_side": 8,
+      "raw_bell_fidelity": 0.99,
+      "reconfig_delay_s": 0.0,
+      "requests": 24,
+      "seeds_kind": "scale_confirm",
+      "skew_mode": "zipf_1.5",
+      "stage_loss_db": 0.0
+    },
+    {
+      "arrival_rate": 40000.0,
+      "capacity_multiplier": 2,
+      "cell_id": "m8_2E_zipf_1.5_l0p25dB",
+      "deadline_s": 0.005,
+      "excitation_rate_hz": 20000.0,
+      "mesh_side": 8,
+      "raw_bell_fidelity": 0.99,
+      "reconfig_delay_s": 1e-08,
+      "requests": 24,
+      "seeds_kind": "scale_confirm",
+      "skew_mode": "zipf_1.5",
+      "stage_loss_db": 0.25
+    },
+    {
+      "arrival_rate": 40000.0,
+      "capacity_multiplier": 2,
+      "cell_id": "m8_2E_zipf_1.5_l0p50dB",
+      "deadline_s": 0.005,
+      "excitation_rate_hz": 20000.0,
+      "mesh_side": 8,
+      "raw_bell_fidelity": 0.99,
+      "reconfig_delay_s": 1e-08,
+      "requests": 24,
+      "seeds_kind": "scale_confirm",
+      "skew_mode": "zipf_1.5",
+      "stage_loss_db": 0.5
+    }
+  ],
+  "critique_id": "R-NPJ-2",
+  "evidence_classes": [
+    "EC-1",
+    "EC-3"
+  ],
+  "frozen_baseline_sha256": "c75b64605591dd2dea3aeb599b53eb15a22b9125048cd04d6d4df1dccf1cb4d8",
+  "frozen_v2_baseline_sha256": "4118d1db611961c15d28e11016945fafafdb062be08fc0087411ec94df849f9d",
+  "geometries_4x4": [
+    "per_link",
+    "1x2",
+    "2x2",
+    "2x4",
+    "4x4_global_tiered",
+    "pure_global_pool"
+  ],
+  "geometries_8x8": [
+    "per_link",
+    "1x2",
+    "2x2",
+    "2x4",
+    "4x4",
+    "4x8",
+    "global_tiered",
+    "pure_global_pool"
+  ],
+  "git_heads": {
+    "dequint_q1_foundry": "7651b60364ee15f01cf04fcaea48ced9a2991316",
+    "dequint_research": "17ffa827e854650b711744d41527c444926f053b",
+    "sequence": "88f92cca8aaa6dbf82bccc6a759465120afbdd34"
+  },
+  "locked_spillover_queue_threshold": 0,
+  "package_versions": {
+    "dequint_v2": "2.0.0",
+    "dequint_v3": "3.0.0",
+    "networkx": "3.7",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "pymatching": "2.4.0",
+    "pytest": "9.2.0",
+    "python": "3.12.0",
+    "python-docx": "1.2.0",
+    "qiskit": "2.2.3",
+    "qiskit-aer": "0.17.2",
+    "scipy": "1.18.1",
+    "sequence": "1.3.0",
+    "simpy": "4.1.1",
+    "stim": "1.16.0"
+  },
+  "phase": "smoke",
+  "qpu_jobs_submitted": 0,
+  "scale_confirm_seeds": [
+    1001,
+    1002
+  ],
+  "schema_version": "3.0",
+  "seeds": [
+    1001,
+    1002
+  ],
+  "source_sha256s": {
+    "v3_extensions/dequint_v3/__init__.py": "58ba64c930a26f6ede32bebbe6b5b31e616b945c478b20e46d1f7b22e16a04b2",
+    "v3_extensions/dequint_v3/r2_kstage_tile_scaling.py": "3c1688f8982b2ba296729e94e9d5409f590d1888ba73d82afcff84f496c3312e",
+    "v3_extensions/scripts/run_r1_r2_study.py": "b9f351cf6d9cf2a89a65fe127171ffa0b9981323e1abb40a59f8e2a15e5a25ae"
+  },
+  "stage_loss_grid_db": [
+    0.0,
+    0.15,
+    0.25,
+    0.35,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "study_id": "EXP-NPJ-02",
+  "utc_timestamp": "2026-12-05T17:21:53.523753+00:00"
+}

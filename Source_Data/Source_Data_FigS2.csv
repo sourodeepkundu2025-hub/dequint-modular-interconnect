@@ -1,0 +1,57 @@
+panel,group,policy,x_value,y_value,ci95_lo,ci95_hi,units
+a_2x2_x_memory,2x2_X,Static-HH,3,0.01066,0.010042,0.011316,decoded_ler
+a_2x2_x_memory,2x2_X,Static-HH,5,0.00316,0.002831,0.003527,decoded_ler
+a_2x2_x_memory,2x2_X,Static-HH,7,0.00067,0.000528,0.000851,decoded_ler
+a_2x2_x_memory,2x2_X,JPRT Full,3,0.00326,0.002925,0.003633,decoded_ler
+a_2x2_x_memory,2x2_X,JPRT Full,5,0.00208,0.001816,0.002382,decoded_ler
+a_2x2_x_memory,2x2_X,JPRT Full,7,0.00052,0.000397,0.000682,decoded_ler
+a_2x2_x_memory,2x2_X,Telegate-Only,3,0.00419,0.003808,0.00461,decoded_ler
+a_2x2_x_memory,2x2_X,Telegate-Only,5,0.00073,0.000581,0.000918,decoded_ler
+a_2x2_x_memory,2x2_X,Telegate-Only,7,0.00014,8.3e-05,0.000235,decoded_ler
+a_2x2_x_memory,2x2_X,JPRT Hook-Safe,3,0.00372,0.003361,0.004117,decoded_ler
+a_2x2_x_memory,2x2_X,JPRT Hook-Safe,5,0.00067,0.000528,0.000851,decoded_ler
+a_2x2_x_memory,2x2_X,JPRT Hook-Safe,7,7e-05,3.4e-05,0.000144,decoded_ler
+b_threshold_sensitivity,2×2 Z p=0.1%,Static-HH,2×2 Z p=0.1%,6.7983,,,threshold_pct
+b_threshold_sensitivity,2×2 Z p=0.2%,Static-HH,2×2 Z p=0.2%,6.0449,,,threshold_pct
+b_threshold_sensitivity,2×2 Z p=0.3%,Static-HH,2×2 Z p=0.3%,5.2293,,,threshold_pct
+b_threshold_sensitivity,2×2 X p=0.1%,Static-HH,2×2 X p=0.1%,7.7653,,,threshold_pct
+b_threshold_sensitivity,4×4 Z p=0.1%,Static-HH,4×4 Z p=0.1%,7.3194,,,threshold_pct
+b_threshold_sensitivity,2×2 Z p=0.1%,JPRT Full,2×2 Z p=0.1%,11.4927,,,threshold_pct
+b_threshold_sensitivity,2×2 Z p=0.2%,JPRT Full,2×2 Z p=0.2%,11.0,,,threshold_pct
+b_threshold_sensitivity,2×2 Z p=0.3%,JPRT Full,2×2 Z p=0.3%,9.7806,,,threshold_pct
+b_threshold_sensitivity,2×2 X p=0.1%,JPRT Full,2×2 X p=0.1%,8.5579,,,threshold_pct
+b_threshold_sensitivity,4×4 Z p=0.1%,JPRT Full,4×4 Z p=0.1%,10.7227,,,threshold_pct
+b_threshold_sensitivity,2×2 Z p=0.1%,Telegate-Only,2×2 Z p=0.1%,15.5242,,,threshold_pct
+b_threshold_sensitivity,2×2 Z p=0.2%,Telegate-Only,2×2 Z p=0.2%,14.1858,,,threshold_pct
+b_threshold_sensitivity,2×2 Z p=0.3%,Telegate-Only,2×2 Z p=0.3%,12.8916,,,threshold_pct
+b_threshold_sensitivity,2×2 X p=0.1%,Telegate-Only,2×2 X p=0.1%,15.8571,,,threshold_pct
+b_threshold_sensitivity,4×4 Z p=0.1%,Telegate-Only,4×4 Z p=0.1%,11.3257,,,threshold_pct
+b_threshold_sensitivity,2×2 Z p=0.1%,JPRT Hook-Safe,2×2 Z p=0.1%,18.1542,,,threshold_pct
+b_threshold_sensitivity,2×2 Z p=0.2%,JPRT Hook-Safe,2×2 Z p=0.2%,16.1918,,,threshold_pct
+b_threshold_sensitivity,2×2 Z p=0.3%,JPRT Hook-Safe,2×2 Z p=0.3%,14.2674,,,threshold_pct
+b_threshold_sensitivity,2×2 X p=0.1%,JPRT Hook-Safe,2×2 X p=0.1%,18.7132,,,threshold_pct
+b_threshold_sensitivity,4×4 Z p=0.1%,JPRT Hook-Safe,4×4 Z p=0.1%,15.6261,,,threshold_pct
+c_timeline_t2_boundary,"X-Mem, 200 kHz",JPRT Hook-Safe,3,0.034156,0.033451,0.034875,decoded_ler_t_round_over_T2=0.0239
+c_timeline_t2_boundary,"X-Mem, 200 kHz",JPRT Hook-Safe,5,0.138904,0.137554,0.140265,decoded_ler_t_round_over_T2=0.0385
+c_timeline_t2_boundary,"X-Mem, 200 kHz",JPRT Hook-Safe,7,0.147036,0.145653,0.14843,decoded_ler_t_round_over_T2=0.0411
+c_timeline_t2_boundary,"X-Mem, 2 MHz",JPRT Hook-Safe,3,0.00614,0.005841,0.006454,decoded_ler_t_round_over_T2=0.0027
+c_timeline_t2_boundary,"X-Mem, 2 MHz",JPRT Hook-Safe,5,0.011448,0.011038,0.011873,decoded_ler_t_round_over_T2=0.0042
+c_timeline_t2_boundary,"X-Mem, 2 MHz",JPRT Hook-Safe,7,0.003332,0.003114,0.003566,decoded_ler_t_round_over_T2=0.0044
+c_timeline_t2_boundary,"Z-Mem, 200 kHz",JPRT Hook-Safe,3,0.002698,0.002558,0.002846,decoded_ler_t_round_over_T2=0.0253
+c_timeline_t2_boundary,"Z-Mem, 200 kHz",JPRT Hook-Safe,5,0.005534,0.005332,0.005743,decoded_ler_t_round_over_T2=0.0377
+c_timeline_t2_boundary,"Z-Mem, 200 kHz",JPRT Hook-Safe,7,0.00069,0.000621,0.000767,decoded_ler_t_round_over_T2=0.0412
+c_timeline_t2_boundary,"Z-Mem, 2 MHz",JPRT Hook-Safe,3,0.00271,0.00257,0.002858,decoded_ler_t_round_over_T2=0.0028
+c_timeline_t2_boundary,"Z-Mem, 2 MHz",JPRT Hook-Safe,5,0.00548,0.005279,0.005688,decoded_ler_t_round_over_T2=0.0041
+c_timeline_t2_boundary,"Z-Mem, 2 MHz",JPRT Hook-Safe,7,0.000684,0.000615,0.00076,decoded_ler_t_round_over_T2=0.0045
+d_stim_ghz,GHZ-16 (2×2 cores),SABRE-Cut,6.0,0.85944,0.85662,0.86237,epr_pairs_and_stim_fidelity
+d_stim_ghz,GHZ-32 (4×4 cores),SABRE-Cut,40.0,0.57642,0.57081,0.58219,epr_pairs_and_stim_fidelity
+d_stim_ghz,GHZ-16 (2×2 cores),Static-HH,6.0,0.9161,0.91409,0.91805,epr_pairs_and_stim_fidelity
+d_stim_ghz,GHZ-32 (4×4 cores),Static-HH,40.0,0.61588,0.61127,0.62048,epr_pairs_and_stim_fidelity
+d_stim_ghz,GHZ-16 (2×2 cores),Queue-Rend.,12.8,0.85696,0.85011,0.86345,epr_pairs_and_stim_fidelity
+d_stim_ghz,GHZ-32 (4×4 cores),Queue-Rend.,51.9,0.5637,0.55325,0.57601,epr_pairs_and_stim_fidelity
+d_stim_ghz,GHZ-16 (2×2 cores),Time-Slice*,6.0,0.89777,0.88965,0.90516,epr_pairs_and_stim_fidelity
+d_stim_ghz,GHZ-32 (4×4 cores),Time-Slice*,36.0,0.60858,0.60242,0.61481,epr_pairs_and_stim_fidelity
+d_stim_ghz,GHZ-16 (2×2 cores),Telegate-2D*,3.0,0.93977,0.93605,0.94305,epr_pairs_and_stim_fidelity
+d_stim_ghz,GHZ-32 (4×4 cores),Telegate-2D*,20.0,0.69551,0.68785,0.70237,epr_pairs_and_stim_fidelity
+d_stim_ghz,GHZ-16 (2×2 cores),JPRT Full,3.0,0.93977,0.93605,0.94305,epr_pairs_and_stim_fidelity
+d_stim_ghz,GHZ-32 (4×4 cores),JPRT Full,20.0,0.69551,0.68785,0.70237,epr_pairs_and_stim_fidelity

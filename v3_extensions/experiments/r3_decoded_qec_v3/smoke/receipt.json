@@ -1,0 +1,22 @@
+{
+  "artifact_sha256s": {
+    "PREFLIGHT_FREEZE.json": "e767ce50c2be2b9f317d97df8bf1b4581b1833e6de5fea17d01d490d4a11054f",
+    "R3_SMOKE_SUMMARY.md": "4e937f8845572d52a97d94ed6f271c97d17859a1d65c1edefa1fe9c80a3c615e",
+    "contrasts.json": "a884c7dea1d548cedf8aeb14e7de1fd73bb75f653c200c098f497b1d794b5c9a",
+    "r3_threshold_and_lambda.json": "3b5aaf03538664cc298036f4a53cd8f47d4f904de3fa4ae532aa0941c52c4c30",
+    "raw_runs.jsonl": "3e7d11a1f51708756b00c226bd029d36c6b154707d3322b5310e73b9a0c80164",
+    "summary.csv": "d7a354d89f5cbc6e4121a8918714b804e5ad75a64c2e75e7410fe08895374b77"
+  },
+  "capacity_violations": 0,
+  "critique_id": "R-NPJ-3",
+  "illegal_cross_core_cx": 0,
+  "kill_criterion_passed": false,
+  "ok": true,
+  "phase": "smoke",
+  "qpu_jobs_submitted": 0,
+  "resource_leaks": 0,
+  "schema_version": "3.0",
+  "study_id": "EXP-NPJ-03",
+  "total_runs": 121,
+  "wall_time_s": 24.98176290000083
+}

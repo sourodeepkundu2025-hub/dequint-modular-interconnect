@@ -1,0 +1,20 @@
+{
+  "artifact_sha256s": {
+    "PREFLIGHT_FREEZE.json": "998385d4387babf84798d0d3fb9f01560a776e0ded0e116c1935417a30e10d95",
+    "analytical_crossover_ec1.json": "bdc78b51527c48c6ad042f0245ff512d983ff3f5c3f92e7fd9807210e420e428",
+    "contrasts.json": "c1bb466914625d0db68a45a40bfb9d0620bee07bfbc60c375cc77de5728dcaaf",
+    "physical_envelope_ec6.json": "5fd5c4f62a241491a7ec88cbe3b4396de775fa629ccbd91c1ed1941628fa4a01",
+    "raw_runs.jsonl": "23fe6274b905053aa950b48779c8a75339fbc33efbd438bfe80c16d0cd2f73af",
+    "summary.csv": "5faa833f311c53763910a622832e929c302969e84986f9d7871737bbe3cab263"
+  },
+  "kill_criteria_passed": true,
+  "max_native_events": 13124,
+  "ok": true,
+  "phase": "smoke",
+  "qpu_jobs_submitted": 0,
+  "resource_leaks": 0,
+  "schema_version": "2.0",
+  "study_id": "H4_WINOC_CROSSOVER_AND_ENVELOPE",
+  "total_runs": 10,
+  "wall_time_s": 64.08399409998674
+}

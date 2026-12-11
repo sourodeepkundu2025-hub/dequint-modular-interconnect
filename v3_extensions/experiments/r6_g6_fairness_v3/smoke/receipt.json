@@ -1,0 +1,26 @@
+{
+  "artifact_sha256s": {
+    "PREFLIGHT_FREEZE.json": "36da57a2cb74a784109113ce492d9a326924a5601fd2dc4805884710f2fdda67",
+    "R6_SUMMARY.md": "4d48bb23a0efe2f170ea4d6eeaef4857fd1e124d90c25a2fe03bd6e7254c3b5a",
+    "contrasts.json": "14ae9bd95ea522534dfaa2d8c44de974c1dba7f1d54410c925b97f3b622fe0b4",
+    "r6_dstar_guard_verification.json": "89116bd2b2d807e06a269c121dce5a28e31a0e6304b2b1b423f6346c64f7d382",
+    "r6_explicit_ancilla_qec_mwpm.json": "02fb543ef00d4010b953979c1c5f3117c1a616234eabcf81fddd8ae08fb7d193",
+    "r6_r1_dejmps_registered_contrasts.json": "02fc54d82330eab811d427e66c5678a99bdb5e50dda18c1cd0cba69c93e78dac",
+    "raw_runs.jsonl": "2f58d7d184636ab01f04383838faedbef69943a5a1392c008fa5f35c26ba759d",
+    "summary.csv": "313a660818029b4e07d7fc76743c9f747ed7426cef6ecae6a826a76388947850"
+  },
+  "capacity_violations": 0,
+  "critique_id": "R-G6-FAIRNESS",
+  "dstar_cells_verified": 108,
+  "explicit_qec_points": 54,
+  "illegal_cross_core_cx": 0,
+  "ok": true,
+  "phase": "smoke",
+  "qpu_jobs_submitted": 0,
+  "r1_rows_audited": 640,
+  "resource_leaks": 0,
+  "schema_version": "3.0",
+  "study_id": "EXP-NPJ-06-G6-FAIRNESS",
+  "total_runs": 96,
+  "wall_time_s": 50.17203299999892
+}

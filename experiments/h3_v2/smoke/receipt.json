@@ -1,0 +1,17 @@
+{
+  "artifact_sha256s": {
+    "PREFLIGHT_FREEZE.json": "e06ca83adbcb487bb29b7ed54eca304d6243c42ca81bdcdda5480bbf462d2b1a",
+    "contrasts.json": "df7e3bba45664a474645c34b95a6f2bc3359fb4e7bc90dc5839f275d15868454",
+    "ec2_choi_checks.json": "a81036c7254b3dd13f20247d920353bfc09955bac6003259c98d127781b592ef",
+    "raw_runs.jsonl": "16b40082e5fa1f5b80128e67a18cdaec2ef28ed78cd2087e3049f018397604c6",
+    "summary.csv": "23504f96ac0bbba515eef08e251c897336279a654d523b24fece0644b8f9c3a1"
+  },
+  "capacity_violations": 0,
+  "illegal_cross_core_cx": 0,
+  "ok": true,
+  "phase": "smoke",
+  "qpu_jobs_submitted": 0,
+  "resource_leaks": 0,
+  "total_runs": 12,
+  "wall_time_s": 27.355494899995392
+}

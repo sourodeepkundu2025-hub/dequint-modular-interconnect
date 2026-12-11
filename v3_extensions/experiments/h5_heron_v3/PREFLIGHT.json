@@ -1,0 +1,4129 @@
+{
+  "schema_version": "2.0",
+  "experiment_id": "EXP-DEQ-05",
+  "evidence_class": "EC-7a",
+  "hardware_modality": "superconducting",
+  "processor_family": "IBM Heron r2",
+  "backend_name": "ibm_kingston",
+  "account_alias": "redacted-account",
+  "optimization_level": 0,
+  "qpu_jobs_submitted": 0,
+  "qpu_submission_authorized": false,
+  "num_circuits": 108,
+  "shots_per_circuit": 1536,
+  "total_shots": 165888,
+  "estimated_qpu_seconds": 13.944,
+  "qpu_time_cap_s": 20.0,
+  "quota_remaining_seconds": 508.0,
+  "quota_safety_multiplier_required": 2.0,
+  "max_tvd": 8.104628079763643e-15,
+  "mutation_drop_z_check": {
+    "arm": "telegate_cat_dynamic",
+    "distance": 6,
+    "probe": "+0",
+    "basis": "X",
+    "observed_mutation_tvd": 0.49465,
+    "threshold_min": 0.25,
+    "passed": true
+  },
+  "pinned_chain": {
+    "chain_qubits": [
+      110,
+      109,
+      108,
+      107,
+      106,
+      105,
+      117
+    ],
+    "chain_edges": [
+      [
+        110,
+        109
+      ],
+      [
+        109,
+        108
+      ],
+      [
+        108,
+        107
+      ],
+      [
+        107,
+        106
+      ],
+      [
+        106,
+        105
+      ],
+      [
+        105,
+        117
+      ]
+    ],
+    "edge_cz_errors": [
+      0.00136,
+      0.00124,
+      0.00153,
+      0.00216,
+      0.00139,
+      0.00142
+    ],
+    "qubit_measure2_errors": [
+      0.00366,
+      0.00439,
+      0.01025,
+      0.01514,
+      0.00244,
+      0.00684,
+      0.00317
+    ],
+    "qubit_readout_errors": [
+      0.00488,
+      0.00525,
+      0.00916,
+      0.01221,
+      0.00916,
+      0.00671,
+      0.00317
+    ],
+    "qubit_t2_us": [
+      135.5,
+      205.6,
+      113.1,
+      240.5,
+      164.2,
+      219.8,
+      183.9
+    ]
+  },
+  "interleaved_schedule": [
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "swap_chain_cnot",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "rendezvous_midpoint_dynamic",
+    "telegate_cat_dynamic",
+    "swap_chain_cnot"
+  ],
+  "isa_bundle_sha256": "fca309ec99498f30c78e8f554ecd4626ec2b4812a89a8c4d54630bd21163f367",
+  "circuits": [
+    {
+      "index": 0,
+      "circuit_id": "c000_swap_chain_cnot_d2_00_Z",
+      "arm": "swap_chain_cnot",
+      "distance": 2,
+      "probe": "00",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 5,
+      "two_qubit_depth": 5,
+      "total_depth": 23,
+      "gate_counts": {
+        "cz": 5,
+        "measure": 2,
+        "rz": 20,
+        "sx": 10
+      },
+      "ideal_endpoint_probs": {
+        "00": 1.0000000000000009,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 1.5543122344752192e-15,
+      "qasm3_sha256": "41d9a1a3e3c1070afe0632b710c16f37d0439628fee549b302f2eb1af014fe79"
+    },
+    {
+      "index": 1,
+      "circuit_id": "c001_telegate_cat_dynamic_d2_00_Z",
+      "arm": "telegate_cat_dynamic",
+      "distance": 2,
+      "probe": "00",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 14,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 10,
+        "sx": 5
+      },
+      "ideal_endpoint_probs": {
+        "00": 1.0000000000000009,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 4.996003610813204e-16,
+      "qasm3_sha256": "fb1a337311e493a3da23b77e489b7ec342c7a63114727220a6eeaee097508e8b"
+    },
+    {
+      "index": 2,
+      "circuit_id": "c002_rendezvous_midpoint_dynamic_d2_00_Z",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 2,
+      "probe": "00",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 14,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 10,
+        "sx": 5
+      },
+      "ideal_endpoint_probs": {
+        "00": 1.0000000000000009,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 4.996003610813204e-16,
+      "qasm3_sha256": "a879a69eda74e2b438ed643f2227d76088a17be16fb4284fe3c8c361ebe66d33"
+    },
+    {
+      "index": 3,
+      "circuit_id": "c003_telegate_cat_dynamic_d2_00_X",
+      "arm": "telegate_cat_dynamic",
+      "distance": 2,
+      "probe": "00",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 17,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 14,
+        "sx": 7
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 5.551115123125783e-16,
+      "qasm3_sha256": "4ed3be48fba7530e713c529a06254f059e95fb35f8028424f1291477351b626c"
+    },
+    {
+      "index": 4,
+      "circuit_id": "c004_rendezvous_midpoint_dynamic_d2_00_X",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 2,
+      "probe": "00",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 17,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 14,
+        "sx": 7
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 5.551115123125783e-16,
+      "qasm3_sha256": "774683ddcbaa93095c94c9ce2fdc96b2b0288e34d4386dbffe536ae11d91ef10"
+    },
+    {
+      "index": 5,
+      "circuit_id": "c005_swap_chain_cnot_d2_00_X",
+      "arm": "swap_chain_cnot",
+      "distance": 2,
+      "probe": "00",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 5,
+      "two_qubit_depth": 5,
+      "total_depth": 24,
+      "gate_counts": {
+        "cz": 5,
+        "measure": 2,
+        "rz": 24,
+        "sx": 12
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 1.5543122344752192e-15,
+      "qasm3_sha256": "8efc0207e7323fc62362be93543b7f8b23ce113ff37cf02d37fe3b2d1d98d6c8"
+    },
+    {
+      "index": 6,
+      "circuit_id": "c006_rendezvous_midpoint_dynamic_d2_00_Y",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 2,
+      "probe": "00",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 18,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 16,
+        "sx": 7
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 5.551115123125783e-16,
+      "qasm3_sha256": "de1a1a302acd01300f9aea754cacc2948b75c42d94725b8a188d498eb3fdd04d"
+    },
+    {
+      "index": 7,
+      "circuit_id": "c007_swap_chain_cnot_d2_00_Y",
+      "arm": "swap_chain_cnot",
+      "distance": 2,
+      "probe": "00",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 5,
+      "two_qubit_depth": 5,
+      "total_depth": 25,
+      "gate_counts": {
+        "cz": 5,
+        "measure": 2,
+        "rz": 26,
+        "sx": 12
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 1.5543122344752192e-15,
+      "qasm3_sha256": "a3fda671ea8792446d85de899f73bc8fdd5a15bffcf28c7b00caf6f64cad31fe"
+    },
+    {
+      "index": 8,
+      "circuit_id": "c008_telegate_cat_dynamic_d2_00_Y",
+      "arm": "telegate_cat_dynamic",
+      "distance": 2,
+      "probe": "00",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 18,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 16,
+        "sx": 7
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 5.551115123125783e-16,
+      "qasm3_sha256": "bb6e67ba290275049c0524e77a916a1b66c5b1a6e2ad4108b1c253648b62aa39"
+    },
+    {
+      "index": 9,
+      "circuit_id": "c009_swap_chain_cnot_d2_10_Z",
+      "arm": "swap_chain_cnot",
+      "distance": 2,
+      "probe": "10",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 5,
+      "two_qubit_depth": 5,
+      "total_depth": 23,
+      "gate_counts": {
+        "cz": 5,
+        "measure": 2,
+        "rz": 20,
+        "sx": 10,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 1.0000000000000009
+      },
+      "noiseless_tvd": 1.5543122344752192e-15,
+      "qasm3_sha256": "2979c512052cdb917fdd7f2ef5dadd355ca9438b2ad69aba77308526d986a11a"
+    },
+    {
+      "index": 10,
+      "circuit_id": "c010_telegate_cat_dynamic_d2_10_Z",
+      "arm": "telegate_cat_dynamic",
+      "distance": 2,
+      "probe": "10",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 14,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 10,
+        "sx": 5,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 1.0000000000000009
+      },
+      "noiseless_tvd": 4.996003610813204e-16,
+      "qasm3_sha256": "b8b9050553a397b4981f6519c9c4c4c499dbbf03412ffb9b86e9a65c8e24ed84"
+    },
+    {
+      "index": 11,
+      "circuit_id": "c011_rendezvous_midpoint_dynamic_d2_10_Z",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 2,
+      "probe": "10",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 14,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 10,
+        "sx": 5,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 1.0000000000000009
+      },
+      "noiseless_tvd": 4.996003610813204e-16,
+      "qasm3_sha256": "c39adda47960f27eeefbc290df5e54f26afe31eed958d63339a10faac48bab2a"
+    },
+    {
+      "index": 12,
+      "circuit_id": "c012_telegate_cat_dynamic_d2_10_X",
+      "arm": "telegate_cat_dynamic",
+      "distance": 2,
+      "probe": "10",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 17,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 14,
+        "sx": 7,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 5.551115123125783e-16,
+      "qasm3_sha256": "dd8663f2c2d3136d8fcac87d2ed16538ed910b9f950a50ef3a4b9db79d493468"
+    },
+    {
+      "index": 13,
+      "circuit_id": "c013_rendezvous_midpoint_dynamic_d2_10_X",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 2,
+      "probe": "10",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 17,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 14,
+        "sx": 7,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 5.551115123125783e-16,
+      "qasm3_sha256": "5c089bf905aee9aac31572eff823046a32ed890fa473ea6ee5a5e67f6e352e0a"
+    },
+    {
+      "index": 14,
+      "circuit_id": "c014_swap_chain_cnot_d2_10_X",
+      "arm": "swap_chain_cnot",
+      "distance": 2,
+      "probe": "10",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 5,
+      "two_qubit_depth": 5,
+      "total_depth": 24,
+      "gate_counts": {
+        "cz": 5,
+        "measure": 2,
+        "rz": 24,
+        "sx": 12,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 1.5543122344752192e-15,
+      "qasm3_sha256": "e4fd8807272d05c5a3cd06e3b949fe667910b6507f8bdcfe5d06f011c383ca2b"
+    },
+    {
+      "index": 15,
+      "circuit_id": "c015_rendezvous_midpoint_dynamic_d2_10_Y",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 2,
+      "probe": "10",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 18,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 16,
+        "sx": 7,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 5.551115123125783e-16,
+      "qasm3_sha256": "3c77c8920c98947bbf3f0fb2c8668b0241075856ecf907c36e80553c571ee3c8"
+    },
+    {
+      "index": 16,
+      "circuit_id": "c016_swap_chain_cnot_d2_10_Y",
+      "arm": "swap_chain_cnot",
+      "distance": 2,
+      "probe": "10",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 5,
+      "two_qubit_depth": 5,
+      "total_depth": 25,
+      "gate_counts": {
+        "cz": 5,
+        "measure": 2,
+        "rz": 26,
+        "sx": 12,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 1.5543122344752192e-15,
+      "qasm3_sha256": "2cb3674049203471903b42403bcc618248dfbc083e59ea27cac1ea900edf822a"
+    },
+    {
+      "index": 17,
+      "circuit_id": "c017_telegate_cat_dynamic_d2_10_Y",
+      "arm": "telegate_cat_dynamic",
+      "distance": 2,
+      "probe": "10",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 18,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 16,
+        "sx": 7,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 5.551115123125783e-16,
+      "qasm3_sha256": "c10abe355c17eca9e8eae4090949fb88173d80621fb409c3f5fe3b7cc8221e2a"
+    },
+    {
+      "index": 18,
+      "circuit_id": "c018_swap_chain_cnot_d2_+0_Z",
+      "arm": "swap_chain_cnot",
+      "distance": 2,
+      "probe": "+0",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 5,
+      "two_qubit_depth": 5,
+      "total_depth": 23,
+      "gate_counts": {
+        "cz": 5,
+        "measure": 2,
+        "rz": 22,
+        "sx": 11
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000007,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000007
+      },
+      "noiseless_tvd": 1.5543122344752192e-15,
+      "qasm3_sha256": "c95fc9995cc63055ba3970ddb5730e875cb798cbdb281005ccfb91e113fa27e6"
+    },
+    {
+      "index": 19,
+      "circuit_id": "c019_telegate_cat_dynamic_d2_+0_Z",
+      "arm": "telegate_cat_dynamic",
+      "distance": 2,
+      "probe": "+0",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 14,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 12,
+        "sx": 6
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000007,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000007
+      },
+      "noiseless_tvd": 6.661338147750939e-16,
+      "qasm3_sha256": "65de2bb35bd43e27ad596a7b016e012f350edfbc7135223f5cdcd3ad97de05c8"
+    },
+    {
+      "index": 20,
+      "circuit_id": "c020_rendezvous_midpoint_dynamic_d2_+0_Z",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 2,
+      "probe": "+0",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 14,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 12,
+        "sx": 6
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000007,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000007
+      },
+      "noiseless_tvd": 6.661338147750939e-16,
+      "qasm3_sha256": "17298ff723ce84d11c5e991a195e8e57319c57b3c6b2c3e50c0c49e75160b5a8"
+    },
+    {
+      "index": 21,
+      "circuit_id": "c021_telegate_cat_dynamic_d2_+0_X",
+      "arm": "telegate_cat_dynamic",
+      "distance": 2,
+      "probe": "+0",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 17,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 16,
+        "sx": 8
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000011,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000011
+      },
+      "noiseless_tvd": 6.661338147750939e-16,
+      "qasm3_sha256": "f7d30a8e3fcb5cce03ec2f468e5794118134c4b8ea043cd83780e3c532cacc34"
+    },
+    {
+      "index": 22,
+      "circuit_id": "c022_rendezvous_midpoint_dynamic_d2_+0_X",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 2,
+      "probe": "+0",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 17,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 16,
+        "sx": 8
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000011,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000011
+      },
+      "noiseless_tvd": 6.661338147750939e-16,
+      "qasm3_sha256": "a44c4caed78bb796a898b13b55c5a1838c73ae20f0bd699f6f697a6b23126031"
+    },
+    {
+      "index": 23,
+      "circuit_id": "c023_swap_chain_cnot_d2_+0_X",
+      "arm": "swap_chain_cnot",
+      "distance": 2,
+      "probe": "+0",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 5,
+      "two_qubit_depth": 5,
+      "total_depth": 24,
+      "gate_counts": {
+        "cz": 5,
+        "measure": 2,
+        "rz": 26,
+        "sx": 13
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000011,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000011
+      },
+      "noiseless_tvd": 1.5543122344752192e-15,
+      "qasm3_sha256": "b51aa9718661cae9112e415bba75a1559bb1f50af9300c16d28cbe0bf2d4254d"
+    },
+    {
+      "index": 24,
+      "circuit_id": "c024_rendezvous_midpoint_dynamic_d2_+0_Y",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 2,
+      "probe": "+0",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 18,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 18,
+        "sx": 8
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.5000000000000013,
+        "10": 0.5000000000000013,
+        "11": 0.0
+      },
+      "noiseless_tvd": 6.661338147750939e-16,
+      "qasm3_sha256": "96e1ecd2f52dbfa513d52fea121a6ada3d09975f4db3456e251663df745dde70"
+    },
+    {
+      "index": 25,
+      "circuit_id": "c025_swap_chain_cnot_d2_+0_Y",
+      "arm": "swap_chain_cnot",
+      "distance": 2,
+      "probe": "+0",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 5,
+      "two_qubit_depth": 5,
+      "total_depth": 25,
+      "gate_counts": {
+        "cz": 5,
+        "measure": 2,
+        "rz": 28,
+        "sx": 13
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.5000000000000013,
+        "10": 0.5000000000000013,
+        "11": 0.0
+      },
+      "noiseless_tvd": 1.5543122344752192e-15,
+      "qasm3_sha256": "f6b8e4b5149528a694152e36af0947992b6ada262896988a346beead0ab5cb9e"
+    },
+    {
+      "index": 26,
+      "circuit_id": "c026_telegate_cat_dynamic_d2_+0_Y",
+      "arm": "telegate_cat_dynamic",
+      "distance": 2,
+      "probe": "+0",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 18,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 18,
+        "sx": 8
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.5000000000000013,
+        "10": 0.5000000000000013,
+        "11": 0.0
+      },
+      "noiseless_tvd": 6.661338147750939e-16,
+      "qasm3_sha256": "54175f416ec292f3169818f510cbbac477a8ef625ccec9a28ec22173076e59a0"
+    },
+    {
+      "index": 27,
+      "circuit_id": "c027_swap_chain_cnot_d2_+i+_Z",
+      "arm": "swap_chain_cnot",
+      "distance": 2,
+      "probe": "+i+",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 5,
+      "two_qubit_depth": 5,
+      "total_depth": 23,
+      "gate_counts": {
+        "cz": 5,
+        "measure": 2,
+        "rz": 25,
+        "sx": 12
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.2500000000000005,
+        "01": 0.2500000000000005,
+        "10": 0.2500000000000005,
+        "11": 0.2500000000000005
+      },
+      "noiseless_tvd": 1.5543122344752192e-15,
+      "qasm3_sha256": "7d1a27a87d2273c2f50cbc6f908ef51e74bab412dcb46c9d400c534223295859"
+    },
+    {
+      "index": 28,
+      "circuit_id": "c028_telegate_cat_dynamic_d2_+i+_Z",
+      "arm": "telegate_cat_dynamic",
+      "distance": 2,
+      "probe": "+i+",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 15,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 15,
+        "sx": 7
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.2500000000000005,
+        "01": 0.2500000000000005,
+        "10": 0.2500000000000005,
+        "11": 0.2500000000000005
+      },
+      "noiseless_tvd": 9.992007221626409e-16,
+      "qasm3_sha256": "f4a00c79570e6dc94484554be283bedbf5168f2d58586f93bfb6e9d11915fdfc"
+    },
+    {
+      "index": 29,
+      "circuit_id": "c029_rendezvous_midpoint_dynamic_d2_+i+_Z",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 2,
+      "probe": "+i+",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 17,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 15,
+        "sx": 7
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.2500000000000005,
+        "01": 0.2500000000000005,
+        "10": 0.2500000000000005,
+        "11": 0.2500000000000005
+      },
+      "noiseless_tvd": 9.992007221626409e-16,
+      "qasm3_sha256": "15d0d1525a6642e652cb860743c9520b25a6698e032abef26954e5d65882e983"
+    },
+    {
+      "index": 30,
+      "circuit_id": "c030_telegate_cat_dynamic_d2_+i+_X",
+      "arm": "telegate_cat_dynamic",
+      "distance": 2,
+      "probe": "+i+",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 18,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 19,
+        "sx": 9
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000014,
+        "01": 0.5000000000000014,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 9.992007221626409e-16,
+      "qasm3_sha256": "da87b7b1fe6124c072818b67bae0d043c2d78bf86c601c4d885a56e9a21baff6"
+    },
+    {
+      "index": 31,
+      "circuit_id": "c031_rendezvous_midpoint_dynamic_d2_+i+_X",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 2,
+      "probe": "+i+",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 20,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 19,
+        "sx": 9
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000014,
+        "01": 0.5000000000000014,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 9.992007221626409e-16,
+      "qasm3_sha256": "4ccea1eb3a0bfd0851197c78204ea5b33725175c961000bb6749f3fc0c398ead"
+    },
+    {
+      "index": 32,
+      "circuit_id": "c032_swap_chain_cnot_d2_+i+_X",
+      "arm": "swap_chain_cnot",
+      "distance": 2,
+      "probe": "+i+",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 5,
+      "two_qubit_depth": 5,
+      "total_depth": 24,
+      "gate_counts": {
+        "cz": 5,
+        "measure": 2,
+        "rz": 29,
+        "sx": 14
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000014,
+        "01": 0.5000000000000014,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 1.5543122344752192e-15,
+      "qasm3_sha256": "e21d40da7e8303008e25b90cbdaee59dd507f98149e72b1dc69ede2c4b9e59fb"
+    },
+    {
+      "index": 33,
+      "circuit_id": "c033_rendezvous_midpoint_dynamic_d2_+i+_Y",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 2,
+      "probe": "+i+",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 21,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 21,
+        "sx": 9
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000017,
+        "01": 0.0,
+        "10": 0.5000000000000017,
+        "11": 0.0
+      },
+      "noiseless_tvd": 9.992007221626409e-16,
+      "qasm3_sha256": "6ca3d6aedc3085e74f177c417529dd45a6ed3c07e75a0d05e97f080b07881505"
+    },
+    {
+      "index": 34,
+      "circuit_id": "c034_swap_chain_cnot_d2_+i+_Y",
+      "arm": "swap_chain_cnot",
+      "distance": 2,
+      "probe": "+i+",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 5,
+      "two_qubit_depth": 5,
+      "total_depth": 25,
+      "gate_counts": {
+        "cz": 5,
+        "measure": 2,
+        "rz": 31,
+        "sx": 14
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000017,
+        "01": 0.0,
+        "10": 0.5000000000000017,
+        "11": 0.0
+      },
+      "noiseless_tvd": 1.5543122344752192e-15,
+      "qasm3_sha256": "1910219e41097278f34dc05f1d615af77124dc081b307b2b377a4e1e6fc67d17"
+    },
+    {
+      "index": 35,
+      "circuit_id": "c035_telegate_cat_dynamic_d2_+i+_Y",
+      "arm": "telegate_cat_dynamic",
+      "distance": 2,
+      "probe": "+i+",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 108,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 2,
+      "two_qubit_depth": 2,
+      "total_depth": 19,
+      "gate_counts": {
+        "cz": 2,
+        "measure": 3,
+        "rz": 21,
+        "sx": 9
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000017,
+        "01": 0.0,
+        "10": 0.5000000000000017,
+        "11": 0.0
+      },
+      "noiseless_tvd": 9.992007221626409e-16,
+      "qasm3_sha256": "bd1a0292eb37f2595916d1bfcdd76834cd8e90ca7411d6a3b0eaa0faa07692f9"
+    },
+    {
+      "index": 36,
+      "circuit_id": "c036_swap_chain_cnot_d4_00_Z",
+      "arm": "swap_chain_cnot",
+      "distance": 4,
+      "probe": "00",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 13,
+      "two_qubit_depth": 9,
+      "total_depth": 33,
+      "gate_counts": {
+        "cz": 13,
+        "measure": 2,
+        "rz": 52,
+        "sx": 26
+      },
+      "ideal_endpoint_probs": {
+        "00": 1.0000000000000009,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 4.773959005888173e-15,
+      "qasm3_sha256": "0e8897f5c19f6f4ae013736cc07687d85f001e4e0f517069fb0efe9264b9dbc2"
+    },
+    {
+      "index": 37,
+      "circuit_id": "c037_telegate_cat_dynamic_d4_00_Z",
+      "arm": "telegate_cat_dynamic",
+      "distance": 4,
+      "probe": "00",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 3,
+      "if_else_blocks": 3,
+      "cz_count": 4,
+      "two_qubit_depth": 2,
+      "total_depth": 15,
+      "gate_counts": {
+        "cz": 4,
+        "measure": 5,
+        "rz": 22,
+        "sx": 11
+      },
+      "ideal_endpoint_probs": {
+        "00": 1.0000000000000009,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 4.440892098500626e-16,
+      "qasm3_sha256": "e3cfccd9c98214ea8ed5a727783f2a85493c29f7acb648e391e2df82fb5a8683"
+    },
+    {
+      "index": 38,
+      "circuit_id": "c038_rendezvous_midpoint_dynamic_d4_00_Z",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 4,
+      "probe": "00",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 10,
+      "two_qubit_depth": 6,
+      "total_depth": 29,
+      "gate_counts": {
+        "cz": 10,
+        "measure": 3,
+        "rz": 42,
+        "sx": 21
+      },
+      "ideal_endpoint_probs": {
+        "00": 1.0000000000000009,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 7.771561172376096e-16,
+      "qasm3_sha256": "ef2ba5b6254bcf2439d1a20ae02dff23ee1197f45e3bfd73cf330a8b4f7e7e5d"
+    },
+    {
+      "index": 39,
+      "circuit_id": "c039_telegate_cat_dynamic_d4_00_X",
+      "arm": "telegate_cat_dynamic",
+      "distance": 4,
+      "probe": "00",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 3,
+      "if_else_blocks": 3,
+      "cz_count": 4,
+      "two_qubit_depth": 2,
+      "total_depth": 18,
+      "gate_counts": {
+        "cz": 4,
+        "measure": 5,
+        "rz": 26,
+        "sx": 13
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 4.440892098500626e-16,
+      "qasm3_sha256": "1c7fda1089cf49518500d75824e37526b092abff91334d5d8c61a583534bd181"
+    },
+    {
+      "index": 40,
+      "circuit_id": "c040_rendezvous_midpoint_dynamic_d4_00_X",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 4,
+      "probe": "00",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 10,
+      "two_qubit_depth": 6,
+      "total_depth": 30,
+      "gate_counts": {
+        "cz": 10,
+        "measure": 3,
+        "rz": 46,
+        "sx": 23
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 7.771561172376096e-16,
+      "qasm3_sha256": "2c6f07140d6a32d8ff65522f7947899463962d17f6be2156262e30c5096e4d7b"
+    },
+    {
+      "index": 41,
+      "circuit_id": "c041_swap_chain_cnot_d4_00_X",
+      "arm": "swap_chain_cnot",
+      "distance": 4,
+      "probe": "00",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 13,
+      "two_qubit_depth": 9,
+      "total_depth": 34,
+      "gate_counts": {
+        "cz": 13,
+        "measure": 2,
+        "rz": 56,
+        "sx": 28
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 4.551914400963142e-15,
+      "qasm3_sha256": "339cc5fe6547bc292a7920716ebf4c3e3cfbfab1e9f9d9892f2215ed49c6d7ac"
+    },
+    {
+      "index": 42,
+      "circuit_id": "c042_rendezvous_midpoint_dynamic_d4_00_Y",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 4,
+      "probe": "00",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 10,
+      "two_qubit_depth": 6,
+      "total_depth": 31,
+      "gate_counts": {
+        "cz": 10,
+        "measure": 3,
+        "rz": 48,
+        "sx": 23
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 7.771561172376096e-16,
+      "qasm3_sha256": "479a164c21f33ab0963addc3ecb6ba5705818db5ca2b3d1677191303e4d876b3"
+    },
+    {
+      "index": 43,
+      "circuit_id": "c043_swap_chain_cnot_d4_00_Y",
+      "arm": "swap_chain_cnot",
+      "distance": 4,
+      "probe": "00",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 13,
+      "two_qubit_depth": 9,
+      "total_depth": 35,
+      "gate_counts": {
+        "cz": 13,
+        "measure": 2,
+        "rz": 58,
+        "sx": 28
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 4.6629367034256575e-15,
+      "qasm3_sha256": "daa6fe37482764d487139fa5f4a461e6d4553f2eca926a26b0a8e9ee7a803911"
+    },
+    {
+      "index": 44,
+      "circuit_id": "c044_telegate_cat_dynamic_d4_00_Y",
+      "arm": "telegate_cat_dynamic",
+      "distance": 4,
+      "probe": "00",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 3,
+      "if_else_blocks": 3,
+      "cz_count": 4,
+      "two_qubit_depth": 2,
+      "total_depth": 19,
+      "gate_counts": {
+        "cz": 4,
+        "measure": 5,
+        "rz": 28,
+        "sx": 13
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 4.440892098500626e-16,
+      "qasm3_sha256": "3de47666570228663b376ef9ce86f2b4563419821bd22ba8bff8fad107cd5e9f"
+    },
+    {
+      "index": 45,
+      "circuit_id": "c045_swap_chain_cnot_d4_10_Z",
+      "arm": "swap_chain_cnot",
+      "distance": 4,
+      "probe": "10",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 13,
+      "two_qubit_depth": 9,
+      "total_depth": 33,
+      "gate_counts": {
+        "cz": 13,
+        "measure": 2,
+        "rz": 52,
+        "sx": 26,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 1.0000000000000009
+      },
+      "noiseless_tvd": 4.773959005888173e-15,
+      "qasm3_sha256": "692491c9eccc14bf1435dbdc4048dd8005e2e785e6226787e83689ec343eaefb"
+    },
+    {
+      "index": 46,
+      "circuit_id": "c046_telegate_cat_dynamic_d4_10_Z",
+      "arm": "telegate_cat_dynamic",
+      "distance": 4,
+      "probe": "10",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 3,
+      "if_else_blocks": 3,
+      "cz_count": 4,
+      "two_qubit_depth": 2,
+      "total_depth": 15,
+      "gate_counts": {
+        "cz": 4,
+        "measure": 5,
+        "rz": 22,
+        "sx": 11,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 1.0000000000000009
+      },
+      "noiseless_tvd": 4.440892098500626e-16,
+      "qasm3_sha256": "cf39b56bfa43bc29d8a5319fc5ac427edf9d68b242f739aa6eacc3367117ad7f"
+    },
+    {
+      "index": 47,
+      "circuit_id": "c047_rendezvous_midpoint_dynamic_d4_10_Z",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 4,
+      "probe": "10",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 10,
+      "two_qubit_depth": 6,
+      "total_depth": 29,
+      "gate_counts": {
+        "cz": 10,
+        "measure": 3,
+        "rz": 42,
+        "sx": 21,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 1.0000000000000009
+      },
+      "noiseless_tvd": 7.771561172376096e-16,
+      "qasm3_sha256": "5e229a526f1dce0d754dd3876de7ec9a4a2ec80ce1b1c8874383b33a5a7a9536"
+    },
+    {
+      "index": 48,
+      "circuit_id": "c048_telegate_cat_dynamic_d4_10_X",
+      "arm": "telegate_cat_dynamic",
+      "distance": 4,
+      "probe": "10",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 3,
+      "if_else_blocks": 3,
+      "cz_count": 4,
+      "two_qubit_depth": 2,
+      "total_depth": 18,
+      "gate_counts": {
+        "cz": 4,
+        "measure": 5,
+        "rz": 26,
+        "sx": 13,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 4.440892098500626e-16,
+      "qasm3_sha256": "5bcd45b02177749d204c378d6fdc68ace451c55279a40fedc63d2462bd266869"
+    },
+    {
+      "index": 49,
+      "circuit_id": "c049_rendezvous_midpoint_dynamic_d4_10_X",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 4,
+      "probe": "10",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 10,
+      "two_qubit_depth": 6,
+      "total_depth": 30,
+      "gate_counts": {
+        "cz": 10,
+        "measure": 3,
+        "rz": 46,
+        "sx": 23,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 7.771561172376096e-16,
+      "qasm3_sha256": "f397e70f2e6d173c91a06565d0aa3ef8f5590a323ea70ab61b03541e63910de5"
+    },
+    {
+      "index": 50,
+      "circuit_id": "c050_swap_chain_cnot_d4_10_X",
+      "arm": "swap_chain_cnot",
+      "distance": 4,
+      "probe": "10",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 13,
+      "two_qubit_depth": 9,
+      "total_depth": 34,
+      "gate_counts": {
+        "cz": 13,
+        "measure": 2,
+        "rz": 56,
+        "sx": 28,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 4.551914400963142e-15,
+      "qasm3_sha256": "78d9ba36921fdf744597575208ba4afaee83bfb0264267ca3b59f5425efb3076"
+    },
+    {
+      "index": 51,
+      "circuit_id": "c051_rendezvous_midpoint_dynamic_d4_10_Y",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 4,
+      "probe": "10",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 10,
+      "two_qubit_depth": 6,
+      "total_depth": 31,
+      "gate_counts": {
+        "cz": 10,
+        "measure": 3,
+        "rz": 48,
+        "sx": 23,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 7.771561172376096e-16,
+      "qasm3_sha256": "25a72c4382d7305f6a524f820ab307bcae50e517994b5807aac47ab3767152d9"
+    },
+    {
+      "index": 52,
+      "circuit_id": "c052_swap_chain_cnot_d4_10_Y",
+      "arm": "swap_chain_cnot",
+      "distance": 4,
+      "probe": "10",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 13,
+      "two_qubit_depth": 9,
+      "total_depth": 35,
+      "gate_counts": {
+        "cz": 13,
+        "measure": 2,
+        "rz": 58,
+        "sx": 28,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 4.6629367034256575e-15,
+      "qasm3_sha256": "0a8f6b3d88752962a7bfeb87904d5839ffd52edda4cccc7d5afdeaf294a31e1e"
+    },
+    {
+      "index": 53,
+      "circuit_id": "c053_telegate_cat_dynamic_d4_10_Y",
+      "arm": "telegate_cat_dynamic",
+      "distance": 4,
+      "probe": "10",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 3,
+      "if_else_blocks": 3,
+      "cz_count": 4,
+      "two_qubit_depth": 2,
+      "total_depth": 19,
+      "gate_counts": {
+        "cz": 4,
+        "measure": 5,
+        "rz": 28,
+        "sx": 13,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 4.440892098500626e-16,
+      "qasm3_sha256": "5f226c293c2eecaa265b88483bd2ff19943ad97b9ea18fba4c85735963382c68"
+    },
+    {
+      "index": 54,
+      "circuit_id": "c054_telegate_cat_dynamic_d4_+0_Z",
+      "arm": "telegate_cat_dynamic",
+      "distance": 4,
+      "probe": "+0",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 3,
+      "if_else_blocks": 3,
+      "cz_count": 4,
+      "two_qubit_depth": 2,
+      "total_depth": 15,
+      "gate_counts": {
+        "cz": 4,
+        "measure": 5,
+        "rz": 24,
+        "sx": 12
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000007,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000007
+      },
+      "noiseless_tvd": 7.771561172376096e-16,
+      "qasm3_sha256": "abfe72e5c631fcf4f375ce91300a98620d97899f3e22e448be96047b3934ee3f"
+    },
+    {
+      "index": 55,
+      "circuit_id": "c055_swap_chain_cnot_d4_+0_Z",
+      "arm": "swap_chain_cnot",
+      "distance": 4,
+      "probe": "+0",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 13,
+      "two_qubit_depth": 9,
+      "total_depth": 33,
+      "gate_counts": {
+        "cz": 13,
+        "measure": 2,
+        "rz": 54,
+        "sx": 27
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000007,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000007
+      },
+      "noiseless_tvd": 4.6629367034256575e-15,
+      "qasm3_sha256": "a032ec4587088df3b3d3db41a04fffd88e37dd7003d320830e78f19a20ed8d7b"
+    },
+    {
+      "index": 56,
+      "circuit_id": "c056_rendezvous_midpoint_dynamic_d4_+0_Z",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 4,
+      "probe": "+0",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 10,
+      "two_qubit_depth": 6,
+      "total_depth": 29,
+      "gate_counts": {
+        "cz": 10,
+        "measure": 3,
+        "rz": 44,
+        "sx": 22
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000007,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000007
+      },
+      "noiseless_tvd": 6.661338147750939e-16,
+      "qasm3_sha256": "04e5a8c86ba48cfd4bd82d0ca3d49e008a5f64d10193ca35195217f577cc774b"
+    },
+    {
+      "index": 57,
+      "circuit_id": "c057_swap_chain_cnot_d4_+0_X",
+      "arm": "swap_chain_cnot",
+      "distance": 4,
+      "probe": "+0",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 13,
+      "two_qubit_depth": 9,
+      "total_depth": 34,
+      "gate_counts": {
+        "cz": 13,
+        "measure": 2,
+        "rz": 58,
+        "sx": 29
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000011,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000011
+      },
+      "noiseless_tvd": 4.6629367034256575e-15,
+      "qasm3_sha256": "5da3bf70b5eb1516bfae93fba74938f14c3faa7b1f75e2b3462b4be9bcc6d953"
+    },
+    {
+      "index": 58,
+      "circuit_id": "c058_rendezvous_midpoint_dynamic_d4_+0_X",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 4,
+      "probe": "+0",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 10,
+      "two_qubit_depth": 6,
+      "total_depth": 30,
+      "gate_counts": {
+        "cz": 10,
+        "measure": 3,
+        "rz": 48,
+        "sx": 24
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000011,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000011
+      },
+      "noiseless_tvd": 6.661338147750939e-16,
+      "qasm3_sha256": "d0ac8af9180476608490c403abc6e6194570ebb14209c7c5ea1aacff39e904b2"
+    },
+    {
+      "index": 59,
+      "circuit_id": "c059_telegate_cat_dynamic_d4_+0_X",
+      "arm": "telegate_cat_dynamic",
+      "distance": 4,
+      "probe": "+0",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 3,
+      "if_else_blocks": 3,
+      "cz_count": 4,
+      "two_qubit_depth": 2,
+      "total_depth": 18,
+      "gate_counts": {
+        "cz": 4,
+        "measure": 5,
+        "rz": 28,
+        "sx": 14
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000011,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000011
+      },
+      "noiseless_tvd": 7.771561172376096e-16,
+      "qasm3_sha256": "073966e7e9921eb938b8ff8dc4981997b1879a0ca9db837ffe542a4c5fc7b3d8"
+    },
+    {
+      "index": 60,
+      "circuit_id": "c060_rendezvous_midpoint_dynamic_d4_+0_Y",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 4,
+      "probe": "+0",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 10,
+      "two_qubit_depth": 6,
+      "total_depth": 31,
+      "gate_counts": {
+        "cz": 10,
+        "measure": 3,
+        "rz": 50,
+        "sx": 24
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.5000000000000013,
+        "10": 0.5000000000000013,
+        "11": 0.0
+      },
+      "noiseless_tvd": 6.661338147750939e-16,
+      "qasm3_sha256": "c263cf9e8b1066c00de8305fefbe884053335de52eb8cb7c478c61671715b4da"
+    },
+    {
+      "index": 61,
+      "circuit_id": "c061_telegate_cat_dynamic_d4_+0_Y",
+      "arm": "telegate_cat_dynamic",
+      "distance": 4,
+      "probe": "+0",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 3,
+      "if_else_blocks": 3,
+      "cz_count": 4,
+      "two_qubit_depth": 2,
+      "total_depth": 19,
+      "gate_counts": {
+        "cz": 4,
+        "measure": 5,
+        "rz": 30,
+        "sx": 14
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.5000000000000013,
+        "10": 0.5000000000000013,
+        "11": 0.0
+      },
+      "noiseless_tvd": 7.771561172376096e-16,
+      "qasm3_sha256": "86268b32eb54d9e95926c460c79aa38655410fd07246a647e15cb84ed912fb0f"
+    },
+    {
+      "index": 62,
+      "circuit_id": "c062_swap_chain_cnot_d4_+0_Y",
+      "arm": "swap_chain_cnot",
+      "distance": 4,
+      "probe": "+0",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 13,
+      "two_qubit_depth": 9,
+      "total_depth": 35,
+      "gate_counts": {
+        "cz": 13,
+        "measure": 2,
+        "rz": 60,
+        "sx": 29
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.5000000000000013,
+        "10": 0.5000000000000013,
+        "11": 0.0
+      },
+      "noiseless_tvd": 4.773959005888173e-15,
+      "qasm3_sha256": "5a8f03868e1ba390ba60a817f3739c23f8bfb674078ba88971634a6661b0ade4"
+    },
+    {
+      "index": 63,
+      "circuit_id": "c063_telegate_cat_dynamic_d4_+i+_Z",
+      "arm": "telegate_cat_dynamic",
+      "distance": 4,
+      "probe": "+i+",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 3,
+      "if_else_blocks": 3,
+      "cz_count": 4,
+      "two_qubit_depth": 2,
+      "total_depth": 16,
+      "gate_counts": {
+        "cz": 4,
+        "measure": 5,
+        "rz": 27,
+        "sx": 13
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.2500000000000005,
+        "01": 0.2500000000000005,
+        "10": 0.2500000000000005,
+        "11": 0.2500000000000005
+      },
+      "noiseless_tvd": 9.992007221626409e-16,
+      "qasm3_sha256": "a1d1ead8930b674324bd57220ccc496de5238f37b9e6b53b7f44878d542f2ada"
+    },
+    {
+      "index": 64,
+      "circuit_id": "c064_swap_chain_cnot_d4_+i+_Z",
+      "arm": "swap_chain_cnot",
+      "distance": 4,
+      "probe": "+i+",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 13,
+      "two_qubit_depth": 9,
+      "total_depth": 33,
+      "gate_counts": {
+        "cz": 13,
+        "measure": 2,
+        "rz": 57,
+        "sx": 28
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.2500000000000005,
+        "01": 0.2500000000000005,
+        "10": 0.2500000000000005,
+        "11": 0.2500000000000005
+      },
+      "noiseless_tvd": 4.6629367034256575e-15,
+      "qasm3_sha256": "ce99877e11622df65b684b289bd450f87a2b8f132c5b13a8b583f23c30a157d6"
+    },
+    {
+      "index": 65,
+      "circuit_id": "c065_rendezvous_midpoint_dynamic_d4_+i+_Z",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 4,
+      "probe": "+i+",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 10,
+      "two_qubit_depth": 6,
+      "total_depth": 29,
+      "gate_counts": {
+        "cz": 10,
+        "measure": 3,
+        "rz": 47,
+        "sx": 23
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.2500000000000005,
+        "01": 0.2500000000000005,
+        "10": 0.2500000000000005,
+        "11": 0.2500000000000005
+      },
+      "noiseless_tvd": 3.3306690738754696e-16,
+      "qasm3_sha256": "193861be0b3aeb85bee65647f87fe275e93d7ebbc2a58ebaf2d4eb8bda29c39b"
+    },
+    {
+      "index": 66,
+      "circuit_id": "c066_swap_chain_cnot_d4_+i+_X",
+      "arm": "swap_chain_cnot",
+      "distance": 4,
+      "probe": "+i+",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 13,
+      "two_qubit_depth": 9,
+      "total_depth": 34,
+      "gate_counts": {
+        "cz": 13,
+        "measure": 2,
+        "rz": 61,
+        "sx": 30
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000014,
+        "01": 0.5000000000000014,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 4.6629367034256575e-15,
+      "qasm3_sha256": "be7beb33fd788597c2a8ca1fadac0ee20106e10997dcc95af25d36745dd85db6"
+    },
+    {
+      "index": 67,
+      "circuit_id": "c067_rendezvous_midpoint_dynamic_d4_+i+_X",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 4,
+      "probe": "+i+",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 10,
+      "two_qubit_depth": 6,
+      "total_depth": 30,
+      "gate_counts": {
+        "cz": 10,
+        "measure": 3,
+        "rz": 51,
+        "sx": 25
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000014,
+        "01": 0.5000000000000014,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 3.3306690738754696e-16,
+      "qasm3_sha256": "0f9fdc4338b94b65e20fc4933265b6c694d58f6ab7af1bb64ec792901a5e0a54"
+    },
+    {
+      "index": 68,
+      "circuit_id": "c068_telegate_cat_dynamic_d4_+i+_X",
+      "arm": "telegate_cat_dynamic",
+      "distance": 4,
+      "probe": "+i+",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 3,
+      "if_else_blocks": 3,
+      "cz_count": 4,
+      "two_qubit_depth": 2,
+      "total_depth": 19,
+      "gate_counts": {
+        "cz": 4,
+        "measure": 5,
+        "rz": 31,
+        "sx": 15
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000014,
+        "01": 0.5000000000000014,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 9.992007221626409e-16,
+      "qasm3_sha256": "65167e2fda95d3e8a31387b7823d044d9b5084c4d1d626966260f53708eaf511"
+    },
+    {
+      "index": 69,
+      "circuit_id": "c069_rendezvous_midpoint_dynamic_d4_+i+_Y",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 4,
+      "probe": "+i+",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 10,
+      "two_qubit_depth": 6,
+      "total_depth": 31,
+      "gate_counts": {
+        "cz": 10,
+        "measure": 3,
+        "rz": 53,
+        "sx": 25
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000017,
+        "01": 0.0,
+        "10": 0.5000000000000017,
+        "11": 0.0
+      },
+      "noiseless_tvd": 3.3306690738754696e-16,
+      "qasm3_sha256": "3ca774286288828f3d1ba4bd320f8fe3e643c221a9301e902d070a44bb9d5ebc"
+    },
+    {
+      "index": 70,
+      "circuit_id": "c070_telegate_cat_dynamic_d4_+i+_Y",
+      "arm": "telegate_cat_dynamic",
+      "distance": 4,
+      "probe": "+i+",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 3,
+      "if_else_blocks": 3,
+      "cz_count": 4,
+      "two_qubit_depth": 2,
+      "total_depth": 20,
+      "gate_counts": {
+        "cz": 4,
+        "measure": 5,
+        "rz": 33,
+        "sx": 15
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000017,
+        "01": 0.0,
+        "10": 0.5000000000000017,
+        "11": 0.0
+      },
+      "noiseless_tvd": 9.992007221626409e-16,
+      "qasm3_sha256": "599ea812c5f84f86802171f9b5d2389256aa534274672e397ada8d60f78a9e80"
+    },
+    {
+      "index": 71,
+      "circuit_id": "c071_swap_chain_cnot_d4_+i+_Y",
+      "arm": "swap_chain_cnot",
+      "distance": 4,
+      "probe": "+i+",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 106,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 13,
+      "two_qubit_depth": 9,
+      "total_depth": 35,
+      "gate_counts": {
+        "cz": 13,
+        "measure": 2,
+        "rz": 63,
+        "sx": 30
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000017,
+        "01": 0.0,
+        "10": 0.5000000000000017,
+        "11": 0.0
+      },
+      "noiseless_tvd": 4.6629367034256575e-15,
+      "qasm3_sha256": "19b5f52f66736439e74754e6b69c5d4bed7b78a20c839e3d819237d546fd80bd"
+    },
+    {
+      "index": 72,
+      "circuit_id": "c072_telegate_cat_dynamic_d6_00_Z",
+      "arm": "telegate_cat_dynamic",
+      "distance": 6,
+      "probe": "00",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 5,
+      "if_else_blocks": 5,
+      "cz_count": 6,
+      "two_qubit_depth": 2,
+      "total_depth": 16,
+      "gate_counts": {
+        "cz": 6,
+        "measure": 7,
+        "rz": 34,
+        "sx": 17
+      },
+      "ideal_endpoint_probs": {
+        "00": 1.0000000000000009,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 4.440892098500626e-16,
+      "qasm3_sha256": "d894a8dc362f291e679797dea1f65fbbf346231154c977fd76301c1810ea899b"
+    },
+    {
+      "index": 73,
+      "circuit_id": "c073_swap_chain_cnot_d6_00_Z",
+      "arm": "swap_chain_cnot",
+      "distance": 6,
+      "probe": "00",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 21,
+      "two_qubit_depth": 13,
+      "total_depth": 43,
+      "gate_counts": {
+        "cz": 21,
+        "measure": 2,
+        "rz": 84,
+        "sx": 42
+      },
+      "ideal_endpoint_probs": {
+        "00": 1.0000000000000009,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 7.993605777301127e-15,
+      "qasm3_sha256": "cdb03b02f2088b3f06685b959da6ae79c112efa03f5cdba1f6ba6702e89d7e79"
+    },
+    {
+      "index": 74,
+      "circuit_id": "c074_rendezvous_midpoint_dynamic_d6_00_Z",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 6,
+      "probe": "00",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 18,
+      "two_qubit_depth": 10,
+      "total_depth": 39,
+      "gate_counts": {
+        "cz": 18,
+        "measure": 3,
+        "rz": 74,
+        "sx": 37
+      },
+      "ideal_endpoint_probs": {
+        "00": 1.0000000000000009,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 2.220446049250313e-15,
+      "qasm3_sha256": "4dba4e5a17f453e1581ee37994457d74088947e8f1ae7fcef6efa70f6ba32c0f"
+    },
+    {
+      "index": 75,
+      "circuit_id": "c075_swap_chain_cnot_d6_00_X",
+      "arm": "swap_chain_cnot",
+      "distance": 6,
+      "probe": "00",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 21,
+      "two_qubit_depth": 13,
+      "total_depth": 44,
+      "gate_counts": {
+        "cz": 21,
+        "measure": 2,
+        "rz": 88,
+        "sx": 44
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 7.882583474838611e-15,
+      "qasm3_sha256": "555029cbdf1dbead694c9047f6c64a67d7dee1784c0ce337a113f26f036945fc"
+    },
+    {
+      "index": 76,
+      "circuit_id": "c076_rendezvous_midpoint_dynamic_d6_00_X",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 6,
+      "probe": "00",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 18,
+      "two_qubit_depth": 10,
+      "total_depth": 40,
+      "gate_counts": {
+        "cz": 18,
+        "measure": 3,
+        "rz": 78,
+        "sx": 39
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 2.4424906541753444e-15,
+      "qasm3_sha256": "b35bac6958b0bcd27f44a6bf9e414c0a27c0453ff8ee5514d5329e950a557349"
+    },
+    {
+      "index": 77,
+      "circuit_id": "c077_telegate_cat_dynamic_d6_00_X",
+      "arm": "telegate_cat_dynamic",
+      "distance": 6,
+      "probe": "00",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 5,
+      "if_else_blocks": 5,
+      "cz_count": 6,
+      "two_qubit_depth": 2,
+      "total_depth": 19,
+      "gate_counts": {
+        "cz": 6,
+        "measure": 7,
+        "rz": 38,
+        "sx": 19
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 4.440892098500626e-16,
+      "qasm3_sha256": "1358da8a65ef516d9f9a48929da1f133a78f595cb7cf20c69cb2629bd06e2cea"
+    },
+    {
+      "index": 78,
+      "circuit_id": "c078_rendezvous_midpoint_dynamic_d6_00_Y",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 6,
+      "probe": "00",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 18,
+      "two_qubit_depth": 10,
+      "total_depth": 41,
+      "gate_counts": {
+        "cz": 18,
+        "measure": 3,
+        "rz": 80,
+        "sx": 39
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 2.3314683517128287e-15,
+      "qasm3_sha256": "014db7becc1ac30b1e045ac25b2f94e2613f83fc4e1f537b957ae05950987d36"
+    },
+    {
+      "index": 79,
+      "circuit_id": "c079_telegate_cat_dynamic_d6_00_Y",
+      "arm": "telegate_cat_dynamic",
+      "distance": 6,
+      "probe": "00",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 5,
+      "if_else_blocks": 5,
+      "cz_count": 6,
+      "two_qubit_depth": 2,
+      "total_depth": 20,
+      "gate_counts": {
+        "cz": 6,
+        "measure": 7,
+        "rz": 40,
+        "sx": 19
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 4.440892098500626e-16,
+      "qasm3_sha256": "58af2c98bfe285a0e86c623bd38a5a2154390fbd570838954a355a3c570ef5c4"
+    },
+    {
+      "index": 80,
+      "circuit_id": "c080_swap_chain_cnot_d6_00_Y",
+      "arm": "swap_chain_cnot",
+      "distance": 6,
+      "probe": "00",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 21,
+      "two_qubit_depth": 13,
+      "total_depth": 45,
+      "gate_counts": {
+        "cz": 21,
+        "measure": 2,
+        "rz": 90,
+        "sx": 44
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 7.771561172376096e-15,
+      "qasm3_sha256": "3d3b18fd99a68a2af19a967d1ace76ccf520721f6a67a0370f810dfbe0e6d4fa"
+    },
+    {
+      "index": 81,
+      "circuit_id": "c081_telegate_cat_dynamic_d6_10_Z",
+      "arm": "telegate_cat_dynamic",
+      "distance": 6,
+      "probe": "10",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 5,
+      "if_else_blocks": 5,
+      "cz_count": 6,
+      "two_qubit_depth": 2,
+      "total_depth": 16,
+      "gate_counts": {
+        "cz": 6,
+        "measure": 7,
+        "rz": 34,
+        "sx": 17,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 1.0000000000000009
+      },
+      "noiseless_tvd": 4.440892098500626e-16,
+      "qasm3_sha256": "d385d33e2216de096bdaabdb9f8354563bdfaa703c3a71f6f551a452e638cd3c"
+    },
+    {
+      "index": 82,
+      "circuit_id": "c082_swap_chain_cnot_d6_10_Z",
+      "arm": "swap_chain_cnot",
+      "distance": 6,
+      "probe": "10",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 21,
+      "two_qubit_depth": 13,
+      "total_depth": 43,
+      "gate_counts": {
+        "cz": 21,
+        "measure": 2,
+        "rz": 84,
+        "sx": 42,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 1.0000000000000009
+      },
+      "noiseless_tvd": 7.993605777301127e-15,
+      "qasm3_sha256": "da3dcec08e8368ad55aa5b84ebade793b09867db688c4f4a3781e87ec37a94c2"
+    },
+    {
+      "index": 83,
+      "circuit_id": "c083_rendezvous_midpoint_dynamic_d6_10_Z",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 6,
+      "probe": "10",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 18,
+      "two_qubit_depth": 10,
+      "total_depth": 39,
+      "gate_counts": {
+        "cz": 18,
+        "measure": 3,
+        "rz": 74,
+        "sx": 37,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 1.0000000000000009
+      },
+      "noiseless_tvd": 2.220446049250313e-15,
+      "qasm3_sha256": "5ba31660273adb1e49bad1614789f092837352a33751fabc35f2bcb023455217"
+    },
+    {
+      "index": 84,
+      "circuit_id": "c084_swap_chain_cnot_d6_10_X",
+      "arm": "swap_chain_cnot",
+      "distance": 6,
+      "probe": "10",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 21,
+      "two_qubit_depth": 13,
+      "total_depth": 44,
+      "gate_counts": {
+        "cz": 21,
+        "measure": 2,
+        "rz": 88,
+        "sx": 44,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 7.882583474838611e-15,
+      "qasm3_sha256": "f2e928bb4603a79c8221e881b0f6f900ca9a9c441814545740ccae706e474f6d"
+    },
+    {
+      "index": 85,
+      "circuit_id": "c085_rendezvous_midpoint_dynamic_d6_10_X",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 6,
+      "probe": "10",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 18,
+      "two_qubit_depth": 10,
+      "total_depth": 40,
+      "gate_counts": {
+        "cz": 18,
+        "measure": 3,
+        "rz": 78,
+        "sx": 39,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 2.4424906541753444e-15,
+      "qasm3_sha256": "abaa9451dcd5b646194c317cbb8c59f011e64095d30cca56448c576f8d2348f1"
+    },
+    {
+      "index": 86,
+      "circuit_id": "c086_telegate_cat_dynamic_d6_10_X",
+      "arm": "telegate_cat_dynamic",
+      "distance": 6,
+      "probe": "10",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 5,
+      "if_else_blocks": 5,
+      "cz_count": 6,
+      "two_qubit_depth": 2,
+      "total_depth": 19,
+      "gate_counts": {
+        "cz": 6,
+        "measure": 7,
+        "rz": 38,
+        "sx": 19,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000044,
+        "01": 0.25000000000000044,
+        "10": 0.25000000000000044,
+        "11": 0.25000000000000044
+      },
+      "noiseless_tvd": 4.440892098500626e-16,
+      "qasm3_sha256": "454211324bf3fb7f3b83ddaf2194e6b0c18a3be956703772ec67125a56286773"
+    },
+    {
+      "index": 87,
+      "circuit_id": "c087_rendezvous_midpoint_dynamic_d6_10_Y",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 6,
+      "probe": "10",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 18,
+      "two_qubit_depth": 10,
+      "total_depth": 41,
+      "gate_counts": {
+        "cz": 18,
+        "measure": 3,
+        "rz": 80,
+        "sx": 39,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 2.3314683517128287e-15,
+      "qasm3_sha256": "456d07698526f2ef824bea47e3f204dbb4fd3a727c1d4d4e12446f2c277c6e76"
+    },
+    {
+      "index": 88,
+      "circuit_id": "c088_telegate_cat_dynamic_d6_10_Y",
+      "arm": "telegate_cat_dynamic",
+      "distance": 6,
+      "probe": "10",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 5,
+      "if_else_blocks": 5,
+      "cz_count": 6,
+      "two_qubit_depth": 2,
+      "total_depth": 20,
+      "gate_counts": {
+        "cz": 6,
+        "measure": 7,
+        "rz": 40,
+        "sx": 19,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 4.440892098500626e-16,
+      "qasm3_sha256": "4e59dce9de245fa929424d96e91649063da80e470e868fab95960eca4b76a6f3"
+    },
+    {
+      "index": 89,
+      "circuit_id": "c089_swap_chain_cnot_d6_10_Y",
+      "arm": "swap_chain_cnot",
+      "distance": 6,
+      "probe": "10",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 21,
+      "two_qubit_depth": 13,
+      "total_depth": 45,
+      "gate_counts": {
+        "cz": 21,
+        "measure": 2,
+        "rz": 90,
+        "sx": 44,
+        "x": 1
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.25000000000000056,
+        "01": 0.25000000000000056,
+        "10": 0.25000000000000056,
+        "11": 0.25000000000000056
+      },
+      "noiseless_tvd": 7.771561172376096e-15,
+      "qasm3_sha256": "df1d6784b9e03a66a7611e8e23069f4f1b2e60f2edb9c094ec51ae6acaad5447"
+    },
+    {
+      "index": 90,
+      "circuit_id": "c090_telegate_cat_dynamic_d6_+0_Z",
+      "arm": "telegate_cat_dynamic",
+      "distance": 6,
+      "probe": "+0",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 5,
+      "if_else_blocks": 5,
+      "cz_count": 6,
+      "two_qubit_depth": 2,
+      "total_depth": 16,
+      "gate_counts": {
+        "cz": 6,
+        "measure": 7,
+        "rz": 36,
+        "sx": 18
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000007,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000007
+      },
+      "noiseless_tvd": 6.661338147750939e-16,
+      "qasm3_sha256": "293c3da3761ee94e5e946ac915afecef01ec7187e971da0d30b0d7fcdbbfbef4"
+    },
+    {
+      "index": 91,
+      "circuit_id": "c091_swap_chain_cnot_d6_+0_Z",
+      "arm": "swap_chain_cnot",
+      "distance": 6,
+      "probe": "+0",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 21,
+      "two_qubit_depth": 13,
+      "total_depth": 43,
+      "gate_counts": {
+        "cz": 21,
+        "measure": 2,
+        "rz": 86,
+        "sx": 43
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000007,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000007
+      },
+      "noiseless_tvd": 8.104628079763643e-15,
+      "qasm3_sha256": "f41919ba8310da8bb7e8a7ae20453bb90416be256a7de1c6c2318915a9b9a3ff"
+    },
+    {
+      "index": 92,
+      "circuit_id": "c092_rendezvous_midpoint_dynamic_d6_+0_Z",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 6,
+      "probe": "+0",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 18,
+      "two_qubit_depth": 10,
+      "total_depth": 39,
+      "gate_counts": {
+        "cz": 18,
+        "measure": 3,
+        "rz": 76,
+        "sx": 38
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000007,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000007
+      },
+      "noiseless_tvd": 1.887379141862766e-15,
+      "qasm3_sha256": "b43fa7044bdb923200174a76bc684b2047975bf64b483a98e90da48d2333ecb1"
+    },
+    {
+      "index": 93,
+      "circuit_id": "c093_swap_chain_cnot_d6_+0_X",
+      "arm": "swap_chain_cnot",
+      "distance": 6,
+      "probe": "+0",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 21,
+      "two_qubit_depth": 13,
+      "total_depth": 44,
+      "gate_counts": {
+        "cz": 21,
+        "measure": 2,
+        "rz": 90,
+        "sx": 45
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000011,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000011
+      },
+      "noiseless_tvd": 7.771561172376096e-15,
+      "qasm3_sha256": "649eae83c4c7d6a1e998b2a5b8692e135efc829a315333e7dddc39f17f57a1dd"
+    },
+    {
+      "index": 94,
+      "circuit_id": "c094_rendezvous_midpoint_dynamic_d6_+0_X",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 6,
+      "probe": "+0",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 18,
+      "two_qubit_depth": 10,
+      "total_depth": 40,
+      "gate_counts": {
+        "cz": 18,
+        "measure": 3,
+        "rz": 80,
+        "sx": 40
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000011,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000011
+      },
+      "noiseless_tvd": 1.7763568394002505e-15,
+      "qasm3_sha256": "ca39498f6c11addd4db9c0530aec974eabc32e885da609f40409a56e5c1ef9c8"
+    },
+    {
+      "index": 95,
+      "circuit_id": "c095_telegate_cat_dynamic_d6_+0_X",
+      "arm": "telegate_cat_dynamic",
+      "distance": 6,
+      "probe": "+0",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 5,
+      "if_else_blocks": 5,
+      "cz_count": 6,
+      "two_qubit_depth": 2,
+      "total_depth": 19,
+      "gate_counts": {
+        "cz": 6,
+        "measure": 7,
+        "rz": 40,
+        "sx": 20
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000011,
+        "01": 0.0,
+        "10": 0.0,
+        "11": 0.5000000000000011
+      },
+      "noiseless_tvd": 6.661338147750939e-16,
+      "qasm3_sha256": "ae36c86fd9eb2488260e7caf9f7fc58b6f1523118daadbda3e1bf54d1648ffff"
+    },
+    {
+      "index": 96,
+      "circuit_id": "c096_rendezvous_midpoint_dynamic_d6_+0_Y",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 6,
+      "probe": "+0",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 18,
+      "two_qubit_depth": 10,
+      "total_depth": 41,
+      "gate_counts": {
+        "cz": 18,
+        "measure": 3,
+        "rz": 82,
+        "sx": 40
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.5000000000000013,
+        "10": 0.5000000000000013,
+        "11": 0.0
+      },
+      "noiseless_tvd": 1.9984014443252818e-15,
+      "qasm3_sha256": "0f015668fb0b4cf0bf8421ff53f29012fecf3d876fccb4952c85e7bab9065b97"
+    },
+    {
+      "index": 97,
+      "circuit_id": "c097_telegate_cat_dynamic_d6_+0_Y",
+      "arm": "telegate_cat_dynamic",
+      "distance": 6,
+      "probe": "+0",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 5,
+      "if_else_blocks": 5,
+      "cz_count": 6,
+      "two_qubit_depth": 2,
+      "total_depth": 20,
+      "gate_counts": {
+        "cz": 6,
+        "measure": 7,
+        "rz": 42,
+        "sx": 20
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.5000000000000013,
+        "10": 0.5000000000000013,
+        "11": 0.0
+      },
+      "noiseless_tvd": 6.661338147750939e-16,
+      "qasm3_sha256": "20bfaa1933e004994d3e93b1edc85e90070ee1e492bb86975dc12ba76bb459f4"
+    },
+    {
+      "index": 98,
+      "circuit_id": "c098_swap_chain_cnot_d6_+0_Y",
+      "arm": "swap_chain_cnot",
+      "distance": 6,
+      "probe": "+0",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 21,
+      "two_qubit_depth": 13,
+      "total_depth": 45,
+      "gate_counts": {
+        "cz": 21,
+        "measure": 2,
+        "rz": 92,
+        "sx": 45
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.0,
+        "01": 0.5000000000000013,
+        "10": 0.5000000000000013,
+        "11": 0.0
+      },
+      "noiseless_tvd": 7.66053886991358e-15,
+      "qasm3_sha256": "d20f6fa344b5e89e5b1a2d1aadbbe8b2af0a0d2e337d4d6f890517465689a450"
+    },
+    {
+      "index": 99,
+      "circuit_id": "c099_telegate_cat_dynamic_d6_+i+_Z",
+      "arm": "telegate_cat_dynamic",
+      "distance": 6,
+      "probe": "+i+",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 5,
+      "if_else_blocks": 5,
+      "cz_count": 6,
+      "two_qubit_depth": 2,
+      "total_depth": 17,
+      "gate_counts": {
+        "cz": 6,
+        "measure": 7,
+        "rz": 39,
+        "sx": 19
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.2500000000000005,
+        "01": 0.2500000000000005,
+        "10": 0.2500000000000005,
+        "11": 0.2500000000000005
+      },
+      "noiseless_tvd": 1.1102230246251565e-15,
+      "qasm3_sha256": "952d673acfeb4f50897dd083fa1e890fa0f091bb5593ae46d1399964415ab9db"
+    },
+    {
+      "index": 100,
+      "circuit_id": "c100_swap_chain_cnot_d6_+i+_Z",
+      "arm": "swap_chain_cnot",
+      "distance": 6,
+      "probe": "+i+",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 21,
+      "two_qubit_depth": 13,
+      "total_depth": 43,
+      "gate_counts": {
+        "cz": 21,
+        "measure": 2,
+        "rz": 89,
+        "sx": 44
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.2500000000000005,
+        "01": 0.2500000000000005,
+        "10": 0.2500000000000005,
+        "11": 0.2500000000000005
+      },
+      "noiseless_tvd": 7.771561172376096e-15,
+      "qasm3_sha256": "4a054b519408eb71ee9197cae3219fc93c8d9e58c035ab39ae492e4663efb9b0"
+    },
+    {
+      "index": 101,
+      "circuit_id": "c101_rendezvous_midpoint_dynamic_d6_+i+_Z",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 6,
+      "probe": "+i+",
+      "basis": "Z",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 18,
+      "two_qubit_depth": 10,
+      "total_depth": 39,
+      "gate_counts": {
+        "cz": 18,
+        "measure": 3,
+        "rz": 79,
+        "sx": 39
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.2500000000000005,
+        "01": 0.2500000000000005,
+        "10": 0.2500000000000005,
+        "11": 0.2500000000000005
+      },
+      "noiseless_tvd": 1.5543122344752192e-15,
+      "qasm3_sha256": "0e5d9a76d8e7b2c0447c1f4812ff9384f3a47858601c082a4814b1abc3edeb5f"
+    },
+    {
+      "index": 102,
+      "circuit_id": "c102_swap_chain_cnot_d6_+i+_X",
+      "arm": "swap_chain_cnot",
+      "distance": 6,
+      "probe": "+i+",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 21,
+      "two_qubit_depth": 13,
+      "total_depth": 44,
+      "gate_counts": {
+        "cz": 21,
+        "measure": 2,
+        "rz": 93,
+        "sx": 46
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000014,
+        "01": 0.5000000000000014,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 7.549516567451064e-15,
+      "qasm3_sha256": "327edfb5cc4d2101e40db61c5856cc5160736cef12eafd2b9605c9af17bf0e68"
+    },
+    {
+      "index": 103,
+      "circuit_id": "c103_rendezvous_midpoint_dynamic_d6_+i+_X",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 6,
+      "probe": "+i+",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 18,
+      "two_qubit_depth": 10,
+      "total_depth": 40,
+      "gate_counts": {
+        "cz": 18,
+        "measure": 3,
+        "rz": 83,
+        "sx": 41
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000014,
+        "01": 0.5000000000000014,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 1.4432899320127035e-15,
+      "qasm3_sha256": "e3631c8f1b28eee30dea882e2ee92c14e8db88955a536452b4a79b06f9d724f2"
+    },
+    {
+      "index": 104,
+      "circuit_id": "c104_telegate_cat_dynamic_d6_+i+_X",
+      "arm": "telegate_cat_dynamic",
+      "distance": 6,
+      "probe": "+i+",
+      "basis": "X",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 5,
+      "if_else_blocks": 5,
+      "cz_count": 6,
+      "two_qubit_depth": 2,
+      "total_depth": 20,
+      "gate_counts": {
+        "cz": 6,
+        "measure": 7,
+        "rz": 43,
+        "sx": 21
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000014,
+        "01": 0.5000000000000014,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "noiseless_tvd": 1.1102230246251565e-15,
+      "qasm3_sha256": "d9bcdd1b46458a433e5067f074f5101fdc7fa5263780d5e0023ce5cc885d51e9"
+    },
+    {
+      "index": 105,
+      "circuit_id": "c105_rendezvous_midpoint_dynamic_d6_+i+_Y",
+      "arm": "rendezvous_midpoint_dynamic",
+      "distance": 6,
+      "probe": "+i+",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 1,
+      "if_else_blocks": 1,
+      "cz_count": 18,
+      "two_qubit_depth": 10,
+      "total_depth": 41,
+      "gate_counts": {
+        "cz": 18,
+        "measure": 3,
+        "rz": 85,
+        "sx": 41
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000017,
+        "01": 0.0,
+        "10": 0.5000000000000017,
+        "11": 0.0
+      },
+      "noiseless_tvd": 1.6653345369377348e-15,
+      "qasm3_sha256": "723b5ff59df393cbcd59fd73ec3eaebb3c75340965c0723b57476f0af68dc3b9"
+    },
+    {
+      "index": 106,
+      "circuit_id": "c106_telegate_cat_dynamic_d6_+i+_Y",
+      "arm": "telegate_cat_dynamic",
+      "distance": 6,
+      "probe": "+i+",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 5,
+      "if_else_blocks": 5,
+      "cz_count": 6,
+      "two_qubit_depth": 2,
+      "total_depth": 21,
+      "gate_counts": {
+        "cz": 6,
+        "measure": 7,
+        "rz": 45,
+        "sx": 21
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000017,
+        "01": 0.0,
+        "10": 0.5000000000000017,
+        "11": 0.0
+      },
+      "noiseless_tvd": 1.1102230246251565e-15,
+      "qasm3_sha256": "16544d794b8709ce623d7a933210a4a6b6c7be76a108e5f31e8b1ce9879eb4cb"
+    },
+    {
+      "index": 107,
+      "circuit_id": "c107_swap_chain_cnot_d6_+i+_Y",
+      "arm": "swap_chain_cnot",
+      "distance": 6,
+      "probe": "+i+",
+      "basis": "Y",
+      "active_physical_qubits": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        105,
+        117
+      ],
+      "endpoint_control_qubit": 110,
+      "endpoint_target_qubit": 117,
+      "mid_circuit_measurements": 0,
+      "if_else_blocks": 0,
+      "cz_count": 21,
+      "two_qubit_depth": 13,
+      "total_depth": 45,
+      "gate_counts": {
+        "cz": 21,
+        "measure": 2,
+        "rz": 95,
+        "sx": 46
+      },
+      "ideal_endpoint_probs": {
+        "00": 0.5000000000000017,
+        "01": 0.0,
+        "10": 0.5000000000000017,
+        "11": 0.0
+      },
+      "noiseless_tvd": 7.549516567451064e-15,
+      "qasm3_sha256": "acce06dc0d74c573a4965aeb44fba3cc39db14fee2ced484abea456f7cc99d93"
+    }
+  ]
+}

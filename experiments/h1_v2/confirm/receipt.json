@@ -1,0 +1,18 @@
+{
+  "artifact_sha256s": {
+    "H1_SUMMARY.md": "727a954f497ff2c2884739e0efe861b7108cfe40ccba0ba5c5da899c288383fb",
+    "PREFLIGHT_FREEZE.json": "7b4b3c8a9cc93bfa72b4535b612f808d6abebb03e8072ad77fff7d1687a8bc20",
+    "contrasts.json": "c0bd126e3a803fb9b764069526037a34479a21a6f9d9081755f8f6eee3c9db05",
+    "ec1_rho_star_sweep.json": "4dcf2b2db9abc2086a8ee87ef60a9626b8f8c06a71b605616555cc23d5319d3d",
+    "ec2_bbpssw_noisy_check.json": "574f4a87b4846dc8ecc6abe662275a3c9a4e96859861878ad63d612221e97108",
+    "raw_runs.jsonl": "253c067b744e43c330d3a8c7f4e23243342c5d29c50be6cf9649beb5e66e9968",
+    "summary.csv": "f01a315a7bcaa7cd30ebaabf5c77209df44ee5b80d620f3fbb9d8fc7a63458a8"
+  },
+  "kill_criteria_passed": false,
+  "ok": true,
+  "phase": "confirm",
+  "qpu_jobs_submitted": 0,
+  "resource_leaks": 0,
+  "total_runs": 1380,
+  "wall_time_s": 859.2801249000186
+}

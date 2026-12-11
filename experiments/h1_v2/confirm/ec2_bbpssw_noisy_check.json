@@ -1,0 +1,79 @@
+{
+  "checks": [
+    {
+      "abs_fidelity_err": 2.220446049250313e-16,
+      "abs_p_acc_err": 2.220446049250313e-16,
+      "analytic_fidelity": 0.7352941176470588,
+      "analytic_p_acc": 0.6799999999999999,
+      "evidence_class": "EC-2",
+      "fidelity_a": 0.7,
+      "fidelity_b": 0.7,
+      "local_cnot_error": 0.0,
+      "qiskit_fidelity": 0.7352941176470585,
+      "qiskit_p_acc": 0.6799999999999997
+    },
+    {
+      "abs_fidelity_err": 3.3306690738754696e-16,
+      "abs_p_acc_err": 3.3306690738754696e-16,
+      "analytic_fidelity": 0.9099437148217636,
+      "analytic_p_acc": 0.8528,
+      "evidence_class": "EC-2",
+      "fidelity_a": 0.88,
+      "fidelity_b": 0.88,
+      "local_cnot_error": 0.0,
+      "qiskit_fidelity": 0.9099437148217633,
+      "qiskit_p_acc": 0.8527999999999997
+    },
+    {
+      "abs_fidelity_err": 2.220446049250313e-16,
+      "abs_p_acc_err": 5.551115123125783e-16,
+      "analytic_fidelity": 0.8954767510872824,
+      "analytic_p_acc": 0.8345679291733334,
+      "evidence_class": "EC-2",
+      "fidelity_a": 0.88,
+      "fidelity_b": 0.85,
+      "local_cnot_error": 0.002,
+      "qiskit_fidelity": 0.8954767510872822,
+      "qiskit_p_acc": 0.8345679291733329
+    },
+    {
+      "abs_fidelity_err": 1.1102230246251565e-16,
+      "abs_p_acc_err": 6.661338147750939e-16,
+      "analytic_fidelity": 0.9302461299175083,
+      "analytic_p_acc": 0.8829929370864198,
+      "evidence_class": "EC-2",
+      "fidelity_a": 0.92,
+      "fidelity_b": 0.9,
+      "local_cnot_error": 0.005,
+      "qiskit_fidelity": 0.9302461299175082,
+      "qiskit_p_acc": 0.8829929370864191
+    },
+    {
+      "abs_fidelity_err": 5.551115123125783e-16,
+      "abs_p_acc_err": 1.1102230246251565e-16,
+      "analytic_fidelity": 0.9567753340550312,
+      "analytic_p_acc": 0.9263132602469134,
+      "evidence_class": "EC-2",
+      "fidelity_a": 0.95,
+      "fidelity_b": 0.95,
+      "local_cnot_error": 0.01,
+      "qiskit_fidelity": 0.9567753340550307,
+      "qiskit_p_acc": 0.9263132602469133
+    },
+    {
+      "abs_fidelity_err": 1.1102230246251565e-16,
+      "abs_p_acc_err": 7.771561172376096e-16,
+      "analytic_fidelity": 0.7820951921399729,
+      "analytic_p_acc": 0.7270317037037037,
+      "evidence_class": "EC-2",
+      "fidelity_a": 0.75,
+      "fidelity_b": 0.82,
+      "local_cnot_error": 0.05,
+      "qiskit_fidelity": 0.782095192139973,
+      "qiskit_p_acc": 0.727031703703703
+    }
+  ],
+  "evidence_class": "EC-2",
+  "max_abs_err": 7.771561172376096e-16,
+  "schema_version": "2.0"
+}
