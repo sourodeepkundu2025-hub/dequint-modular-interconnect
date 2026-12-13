@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "DEQUINT: Visibility-Aware Phase-Aligned Entanglement Purification for Fault-Tolerant Modular Quantum Interconnects"
+message: "If you use this software, simulation suite, or Source Data tables, please cite this repository and the accompanying DEQUINT manuscript."
+type: software
+authors:
+  - family-names: Kundu
+    given-names: Sourodeep
+    orcid: "https://orcid.org/0009-0001-1249-7136"
+    affiliation: "School of Computer Science and Engineering (SCOPE), Vellore Institute of Technology (VIT), Vellore, India"
+  - family-names: Kundu
+    given-names: Anindita
+    affiliation: "School of Computer Science and Engineering (SCOPE), Vellore Institute of Technology (VIT), Vellore, India"
+repository-code: "https://github.com/sourodeepkundu2025-hub/dequint-modular-interconnect"
+url: "https://github.com/sourodeepkundu2025-hub/dequint-modular-interconnect"
+license: MIT
+date-released: "2026-12-11"
+keywords:
+  - quantum-computing
+  - quantum-interconnects
+  - quantum-error-correction
+  - entanglement-purification
+  - stim
+  - reproducible-research
+references:
+  - type: software
+    title: "DEQUINT Baseline Discrete-Event Simulation Archive"
+    repository-code: "https://github.com/sourodeepkundu2025-hub/dequint-research"
